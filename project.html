@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul diganti otomatis oleh project.js sesuai proyek -->
+    <title>Galeri Proyek | Mazaya Rully Fitriafasya</title>
+    <meta name="theme-color" content="#FFFFFF">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300205B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='800' font-size='22' fill='%23F2A900'%3EMRF%3C/text%3E%3C/svg%3E">
+
+    <script src="theme-init.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body class="project-page">
+
+    <!-- =====================================================
+         HEADER HALAMAN GALERI (dengan tombol kembali)
+    ====================================================== -->
+    <header class="navbar is-scrolled" id="navbar">
+        <div class="container nav-inner">
+
+            <div class="pj-nav-left">
+                <a href="index.html#projects" class="back-btn" id="back-btn">
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                    <span id="back-label">Kembali</span>
+                </a>
+
+                <a href="index.html" class="logo" aria-label="Mazaya Rully Fitriafasya — Home">
+                    <span class="logo-mark" aria-hidden="true">MR<em>F</em></span>
+                </a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="lang-switch" role="group" aria-label="Pilih bahasa">
+                    <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                </div>
+
+                <button type="button" class="theme-toggle" id="theme-toggle" role="switch" aria-checked="false" aria-label="Mode gelap">
+                    <span class="theme-icon icon-sun"><i class="fa-solid fa-sun" aria-hidden="true"></i></span>
+                    <span class="theme-icon icon-moon"><i class="fa-solid fa-moon" aria-hidden="true"></i></span>
+                    <span class="theme-knob" aria-hidden="true"></span>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- Isi halaman dibuat oleh project.js dari projects-data.js -->
+    <main id="project-root"></main>
+
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo" aria-label="Mazaya Rully Fitriafasya — Home"><span class="logo-mark" aria-hidden="true">MR<em>F</em></span></a>
+            <p>© <span id="year">2026</span> Mazaya Rully Fitriafasya. <span id="footer-rights">Hak cipta dilindungi.</span></p>
+            <a href="#" class="back-to-top" id="to-top">
+                <span id="footer-top">Kembali ke atas</span> <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+
+
+    <!-- Lightbox: memperbesar foto -->
+    <dialog class="lightbox" id="lightbox">
+        <button type="button" class="lb-btn lb-close" id="lb-close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <button type="button" class="lb-btn lb-prev" id="lb-prev"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+        <img id="lb-image" src="" alt="">
+        <button type="button" class="lb-btn lb-next" id="lb-next"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        <p class="lb-caption" id="lb-caption"></p>
+    </dialog>
+
+
+    <script src="lang.js"></script>
+    <script src="projects-data.js"></script>
+    <script src="project.js"></script>
+
+</body>
+
+</html>

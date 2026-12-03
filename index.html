@@ -1,658 +1,1171 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Caca | Portfolio</title>
+    <title data-i18n="meta.title">Mazaya Rully Fitriafasya | Portofolio</title>
+
+    <meta name="description" data-i18n-attr="content:meta.desc" content="Portofolio Mazaya Rully Fitriafasya — mahasiswa Administrasi Bisnis FISIP Universitas Diponegoro, Owner Tabaico Mentai, Food Content Creator, dan Master of Ceremony.">
+    <meta name="theme-color" content="#FFFFFF">
+
+    <!-- Favicon sederhana (inline SVG) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300205B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='800' font-size='22' fill='%23F2A900'%3EMRF%3C/text%3E%3C/svg%3E">
+
+    <!-- Tema & bahasa dipasang paling awal agar halaman tidak "berkedip" -->
+    <script src="theme-init.js"></script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 
 <body>
 
-    <!-- NAVBAR -->
+    <a href="#about" class="skip-link" data-i18n="ui.skip">Langsung ke konten</a>
 
-    <nav class="navbar">
 
-        <a href="#home" class="logo">
-            Caca.
-        </a>
+    <!-- =====================================================
+         NAVBAR
+    ====================================================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
 
-        <div class="nav-menu">
-
-            <a href="#home">Home</a>
-
-            <a href="#about">About</a>
-
-            <a href="#experience">Experience</a>
-
-            <a href="#portfolio">Portfolio</a>
-
-            <a href="#contact">Contact</a>
-
-        </div>
-
-    </nav>
-
-
-    <!-- HOME / HERO -->
-
-    <section id="home" class="hero">
-
-        <div class="hero-text">
-
-            <p class="small-title">
-                HELLO, I'M
-            </p>
-
-            <h1>
-                Mazaya
-            </h1>
-
-            <h2>
-                Business Administration Student,
-                Entrepreneur &
-                Food Content Creator
-            </h2>
-
-            <p class="hero-description">
-
-                Mahasiswa Administrasi Bisnis yang memiliki ketertarikan
-                pada business development, marketing, entrepreneurship,
-                dan content creation.
-
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#portfolio" class="button primary-button">
-                    Explore My Work
-                </a>
-
-                <a href="#contact" class="button secondary-button">
-                    Contact Me
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <div class="hero-image">
-
-            <div class="image-background"></div>
-
-            <img
-                src="assets/foto caca.jpg"
-                alt="Foto Caca"
-            >
-
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT -->
-
-    <section id="about" class="section">
-
-        <div class="section-heading">
-
-            <p class="section-number">
-                01
-            </p>
-
-            <h2>
-                About Me
-            </h2>
-
-        </div>
-
-
-        <div class="about-container">
-
-            <div class="about-title">
-
-                <h3>
-                    Turning ideas into
-                    meaningful projects.
-                </h3>
-
-            </div>
-
-
-            <div class="about-description">
-
-                <p>
-                    Saya merupakan mahasiswa Administrasi Bisnis
-                    yang aktif mengembangkan pengalaman melalui
-                    organisasi, bisnis, pemasaran, event,
-                    serta pengembangan konten digital.
-                </p>
-
-                <p>
-                    Bagi saya, sebuah ide tidak cukup hanya terlihat
-                    menarik. Ide tersebut perlu diolah menjadi sesuatu
-                    yang memiliki nilai, dapat dikomunikasikan,
-                    dan memberikan dampak nyata.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- INTEREST -->
-
-    <section class="interest-section">
-
-        <p class="small-title">
-            MY INTEREST
-        </p>
-
-        <div class="interest-container">
-
-            <div class="interest-card">
-                <span>01</span>
-                <h3>Business Development</h3>
-            </div>
-
-            <div class="interest-card">
-                <span>02</span>
-                <h3>Marketing</h3>
-            </div>
-
-            <div class="interest-card">
-                <span>03</span>
-                <h3>Content Creation</h3>
-            </div>
-
-            <div class="interest-card">
-                <span>04</span>
-                <h3>Entrepreneurship</h3>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- EXPERIENCE -->
-
-    <section id="experience" class="section">
-
-        <div class="section-heading">
-
-            <p class="section-number">
-                02
-            </p>
-
-            <h2>
-                Experience
-            </h2>
-
-        </div>
-
-
-        <div class="experience-container">
-
-
-            <div class="experience-item">
-
-                <div class="experience-year">
-                    2025 - Present
-                </div>
-
-                <div class="experience-content">
-
-                    <h3>
-                        Owner
-                    </h3>
-
-                    <h4>
-                        Tabaico Mentai
-                    </h4>
-
-                    <p>
-                        Mengembangkan dan mengelola bisnis kuliner
-                        mulai dari branding, strategi pemasaran,
-                        pengembangan produk, operasional,
-                        hingga pengelolaan keuangan.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="experience-item">
-
-                <div class="experience-year">
-                    Organization
-                </div>
-
-                <div class="experience-content">
-
-                    <h3>
-                        Business & Event Projects
-                    </h3>
-
-                    <h4>
-                        University Organization
-                    </h4>
-
-                    <p>
-                        Terlibat dalam pengembangan berbagai project
-                        organisasi yang berkaitan dengan bisnis,
-                        entrepreneurship, event management,
-                        dan marketing.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="experience-item">
-
-                <div class="experience-year">
-                    Content
-                </div>
-
-                <div class="experience-content">
-
-                    <h3>
-                        Content Creator
-                    </h3>
-
-                    <h4>
-                        Social Media
-                    </h4>
-
-                    <p>
-                        Membuat dan mengembangkan konten digital
-                        untuk personal branding, food content,
-                        serta kebutuhan promosi bisnis.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- PORTFOLIO -->
-
-    <section id="portfolio" class="portfolio-section">
-
-        <div class="section-heading">
-
-            <p class="section-number">
-                03
-            </p>
-
-            <h2>
-                Selected Work
-            </h2>
-
-        </div>
-
-
-        <p class="portfolio-intro">
-
-            Beberapa project yang merepresentasikan pengalaman saya
-            dalam bisnis, pemasaran, organisasi, dan content creation.
-
-        </p>
-
-
-        <div class="portfolio-grid">
-
-
-            <article class="project-card">
-
-                <div class="project-slider">
-
-                    <div class="slides">
-
-                        <img
-                            src="assets/tabaico-1.jpg"
-                            class="slide active"
-                            alt="Tabaico Mentai 1"
-                        >
-
-                        <img
-                            src="assets/tabaico-2.jpg"
-                            class="slide"
-                            alt="Tabaico Mentai 2"
-                        >
-
-                        <img
-                            src="assets/tabaico-3.jpg"
-                            class="slide"
-                            alt="Tabaico Mentai 3"
-                        >
-
-                    </div>
-
-
-                    <button type="button" class="slider-button prev">
-                        ‹
-                    </button>
-
-                    <button type="button" class="slider-button next">
-                        ›
-                    </button>
-
-
-                    <div class="slider-dots">
-
-                        <span class="dot active"></span>
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <p class="project-category">
-                        MY BUSINESS
-                    </p>
-
-                    <h3>
-                        Tabaico Mentai
-                    </h3>
-
-                    <p>
-                        Brand kuliner yang dikembangkan melalui
-                        strategi produk, branding, marketing,
-                        dan pengelolaan operasional.
-                    </p>
-
-                </div>
-
-            </article>
-
-
-            <article class="project-card">
-
-                <div class="project-slider">
-
-                    <div class="slides">
-
-                        <img
-                            src="assets/business-1.jpg"
-                            class="slide active"
-                            alt="Business Project 1"
-                        >
-
-                        <img
-                            src="assets/business-2.jpg"
-                            class="slide"
-                            alt="Business Project 2"
-                        >
-
-                        <img
-                            src="assets/business-3.jpg"
-                            class="slide"
-                            alt="Business Project 3"
-                        >
-
-                    </div>
-
-
-                    <button class="slider-button prev">
-                        ‹
-                    </button>
-
-                    <button class="slider-button next">
-                        ›
-                    </button>
-
-
-                    <div class="slider-dots">
-
-                        <span class="dot active"></span>
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <p class="project-category">
-                        BUSINESS PROJECT
-                    </p>
-
-                    <h3>
-                        Business Development
-                    </h3>
-
-                    <p>
-                        Pengembangan project yang berkaitan dengan
-                        bisnis, pemasaran dan entrepreneurship.
-                    </p>
-
-                </div>
-
-            </article>
-
-
-          <article class="project-card">
-
-                <div class="project-slider">
-
-                    <div class="slides">
-
-                        <img
-                            src="assets/content-1.jpg"
-                            class="slide active"
-                            alt="Content Creation 1"
-                        >
-
-                        <img
-                            src="assets/content-2.jpg"
-                            class="slide"
-                            alt="Content Creation 2"
-                        >
-
-                        <img
-                            src="assets/content-3.jpg"
-                            class="slide"
-                            alt="Content Creation 3"
-                        >
-
-                    </div>
-
-
-                    <button class="slider-button prev">
-                        ‹
-                    </button>
-
-                    <button class="slider-button next">
-                        ›
-                    </button>
-
-
-                    <div class="slider-dots">
-
-                        <span class="dot active"></span>
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-
-                    </div>
-
-                </div>
-
-
-                <div class="project-content">
-
-                    <p class="project-category">
-                        CONTENT
-                    </p>
-
-                    <h3>
-                        Content Creation
-                    </h3>
-
-                    <p>
-                        Produksi konten digital untuk food content,
-                        personal branding, dan promosi bisnis.
-                    </p>
-
-                </div>
-
-            </article>
-
-
-        </div>
-
-    </section>
-
-
-    <!-- SKILLS -->
-
-    <section class="skills-section">
-
-        <div class="section-heading">
-
-            <p class="section-number">
-                04
-            </p>
-
-            <h2>
-                Skills
-            </h2>
-
-        </div>
-
-
-        <div class="skills-container">
-
-            <span>Business Development</span>
-
-            <span>Marketing</span>
-
-            <span>Social Media</span>
-
-            <span>Content Creation</span>
-
-            <span>Event Management</span>
-
-            <span>Financial Management</span>
-
-            <span>Branding</span>
-
-            <span>Entrepreneurship</span>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT -->
-
-    <section id="contact" class="contact-section">
-
-        <p class="small-title light-text">
-            LET'S CONNECT
-        </p>
-
-        <h2>
-            Let's create something
-            meaningful together.
-        </h2>
-
-        <p class="contact-description">
-            Terbuka untuk kolaborasi, project,
-            internship, business opportunity,
-            dan content collaboration.
-        </p>
-
-
-        <div class="contact-links">
-
-            <a
-                href="https://instagram.com/usernamekamu"
-                target="_blank"
-                class="contact-link"
-            >
-                <i class="fa-brands fa-instagram"></i>
-
-                <span>Instagram</span>
+            <a href="#home" class="logo" aria-label="Mazaya Rully Fitriafasya — Home">
+                <span class="logo-mark" aria-hidden="true">MR<em>F</em></span>
             </a>
 
+            <nav class="nav-menu" id="nav-menu" data-i18n-attr="aria-label:nav.label" aria-label="Navigasi utama">
+                <a href="#home" class="nav-link active" data-i18n="nav.home">Beranda</a>
+                <a href="#about" class="nav-link" data-i18n="nav.about">Tentang</a>
+                <a href="#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a>
+                <a href="#mc" class="nav-link">MC</a>
+                <a href="#projects" class="nav-link" data-i18n="nav.projects">Proyek</a>
+                <a href="#achievements" class="nav-link" data-i18n="nav.achievements">Prestasi</a>
+                <a href="#skills" class="nav-link" data-i18n="nav.skills">Keahlian</a>
+                <a href="#contact" class="nav-link" data-i18n="nav.contact">Kontak</a>
+            </nav>
 
-            <a
-                href="https://www.linkedin.com/in/mazaya-rully-20a299435?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-                target="_blank"
-                class="contact-link"
-            >
-                <i class="fa-brands fa-linkedin-in"></i>
+            <div class="nav-actions">
 
-                <span>LinkedIn</span>
-            </a>
+                <!-- Pilihan bahasa -->
+                <div class="lang-switch" role="group" data-i18n-attr="aria-label:ui.langGroup" aria-label="Pilih bahasa">
+                    <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                </div>
 
+                <!-- Light / Dark mode -->
+                <button type="button" class="theme-toggle" id="theme-toggle" role="switch" aria-checked="false" data-i18n-attr="aria-label:ui.darkMode" aria-label="Mode gelap">
+                    <span class="theme-icon icon-sun"><i class="fa-solid fa-sun" aria-hidden="true"></i></span>
+                    <span class="theme-icon icon-moon"><i class="fa-solid fa-moon" aria-hidden="true"></i></span>
+                    <span class="theme-knob" aria-hidden="true"></span>
+                </button>
 
-            <a
-                href="mailto:emailkamu@gmail.com"
-                class="contact-link"
-            >
-                <i class="fa-regular fa-envelope"></i>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
 
-                <span>Email</span>
-            </a>
+            </div>
 
         </div>
+    </header>
 
-    </section>
+
+    <main>
+
+        <!-- =====================================================
+             HERO / HOME
+        ====================================================== -->
+        <section id="home" class="hero">
+
+            <span class="hero-streak streak-1" aria-hidden="true"></span>
+            <span class="hero-streak streak-2" aria-hidden="true"></span>
+
+            <div class="container hero-grid">
+
+                <div class="hero-text">
+
+                    <h1 class="hero-name reveal" style="--delay: .1s">
+                        Mazaya
+                        <span class="hero-name-sub">Rully Fitriafasya</span>
+                    </h1>
+
+                    <p class="hero-role reveal" style="--delay: .2s">
+                        <span data-i18n="hero.role1">Mahasiswa Administrasi Bisnis</span>
+                        <span>Entrepreneur</span>
+                        <span>Food Content Creator</span>
+                        <span>MC &amp; Speaker</span>
+                    </p>
+
+                    <p class="hero-description reveal" style="--delay: .3s" data-i18n="hero.desc">
+                        Mahasiswa Administrasi Bisnis Universitas Diponegoro yang menjalankan bisnis F&amp;B
+                        sejak 2021, aktif di organisasi kampus, dan berpengalaman sebagai MC. Tertarik pada
+                        business development, marketing, entrepreneurship, dan content creation.
+                    </p>
+
+                    <div class="hero-buttons reveal" style="--delay: .4s">
+                        <a href="#projects" class="btn btn-primary">
+                            <span data-i18n="hero.cta1">Jelajahi Portofolio</span>
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Hubungi Saya</a>
+                    </div>
+
+                    <ul class="hero-meta reveal" style="--delay: .5s">
+                        <li>
+                            <span class="meta-label" data-i18n="hero.meta1.label">Studi</span>
+                            <span class="meta-value" data-i18n="hero.meta1.value">Administrasi Bisnis, FISIP UNDIP</span>
+                        </li>
+                        <li>
+                            <span class="meta-label" data-i18n="hero.meta2.label">Bisnis</span>
+                            <span class="meta-value" data-i18n="hero.meta2.value">Owner Tabaico Mentai sejak 2021</span>
+                        </li>
+                        <li>
+                            <span class="meta-label" data-i18n="hero.meta3.label">Kreatif</span>
+                            <span class="meta-value">Co-Owner Culinary Semarang</span>
+                        </li>
+                    </ul>
+
+                </div>
 
 
-    <!-- FOOTER -->
+                <!-- Foto utama berbentuk lingkaran -->
+                <div class="hero-visual reveal" style="--delay: .2s">
 
-    <footer>
+                    <span class="photo-glow" aria-hidden="true"></span>
+                    <span class="photo-orbit" aria-hidden="true"></span>
+                    <span class="photo-ring" aria-hidden="true"></span>
 
-        <p>
-            © 2026 Mazaya. Portfolio.
-        </p>
+                    <div class="photo-frame">
+                        <picture>
+                            <source media="(max-width: 600px)" srcset="assets/foto-mazaya-sm.webp">
+                            <img
+                                src="assets/foto-mazaya.webp"
+                                width="1000"
+                                height="1250"
+                                data-i18n-attr="alt:hero.photoAlt"
+                                alt="Foto Mazaya Rully Fitriafasya"
+                                fetchpriority="high"
+                            >
+                        </picture>
+                    </div>
 
-        <a href="#home">
-            Back to Top ↑
-        </a>
+                    <div class="hero-badge badge-business">
+                        <span class="badge-icon"><i class="fa-solid fa-store" aria-hidden="true"></i></span>
+                        <span>
+                            <strong>Small Business Owner</strong>
+                            <small data-i18n="hero.badge1">Tabaico Mentai · sejak 2021</small>
+                        </span>
+                    </div>
 
+                    <div class="hero-badge badge-blogger">
+                        <span class="badge-icon"><i class="fa-solid fa-camera-retro" aria-hidden="true"></i></span>
+                        <span>
+                            <strong>Food Blogger</strong>
+                            <small>Culinary Semarang</small>
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Pita teks berjalan (dekoratif) -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <span>Business Development</span><span class="marquee-star">✦</span>
+                    <span>Entrepreneurship</span><span class="marquee-star">✦</span>
+                    <span>Digital Marketing</span><span class="marquee-star">✦</span>
+                    <span>Content Creation</span><span class="marquee-star">✦</span>
+                    <span>Public Speaking</span><span class="marquee-star">✦</span>
+                    <span>Creative Business</span><span class="marquee-star">✦</span>
+                </div>
+                <div class="marquee-group">
+                    <span>Business Development</span><span class="marquee-star">✦</span>
+                    <span>Entrepreneurship</span><span class="marquee-star">✦</span>
+                    <span>Digital Marketing</span><span class="marquee-star">✦</span>
+                    <span>Content Creation</span><span class="marquee-star">✦</span>
+                    <span>Public Speaking</span><span class="marquee-star">✦</span>
+                    <span>Creative Business</span><span class="marquee-star">✦</span>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- =====================================================
+             01 — ABOUT
+        ====================================================== -->
+        <section id="about" class="section about">
+            <div class="container about-grid">
+
+                <div class="section-head reveal">
+                    <p class="eyebrow"><span class="eyebrow-index">01</span><span data-i18n="about.eyebrow">Tentang Saya</span></p>
+                    <h2 class="section-title" data-i18n="about.title">
+                        Mengubah ide menjadi project yang <em>bermakna</em>.
+                    </h2>
+                </div>
+
+                <div class="about-body">
+
+                    <p class="about-lead reveal" data-i18n="about.lead">
+                        Saya mahasiswa Administrasi Bisnis di Universitas Diponegoro dengan pengalaman
+                        administrasi di Direktorat Akademik UNDIP dan pengalaman langsung menjalankan
+                        bisnis F&amp;B sejak 2021.
+                    </p>
+
+                    <p class="reveal" style="--delay: .1s" data-i18n="about.p2">
+                        Saya terbiasa mengolah data, menyiapkan dokumen, dan berkoordinasi dengan berbagai
+                        pihak, baik di lingkungan kerja maupun saat acara berlangsung. Teliti, dapat
+                        diandalkan, dan cepat beradaptasi dengan lingkungan baru.
+                    </p>
+
+                    <p class="reveal" style="--delay: .15s" data-i18n="about.p3">
+                        Bagi saya, sebuah ide tidak cukup hanya terlihat menarik. Ide tersebut perlu diolah
+                        menjadi sesuatu yang memiliki nilai, dapat dikomunikasikan, dan memberikan dampak nyata.
+                    </p>
+
+                    <!-- Kotak pendidikan -->
+                    <div class="edu-box reveal" style="--delay: .2s">
+                        <span class="edu-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+                        <div class="edu-text">
+                            <strong class="edu-uni">Universitas Diponegoro</strong>
+                            <span class="edu-detail" data-i18n="about.edu">S1 Administrasi Bisnis · FISIP · 2024 – sekarang · IPK 3,66</span>
+                        </div>
+                    </div>
+
+                    <dl class="about-facts">
+                        <div class="fact reveal" style="--delay: .15s">
+                            <dt><i class="fa-solid fa-building-columns" aria-hidden="true"></i> <span data-i18n="about.f2.label">Pekerjaan</span></dt>
+                            <dd data-i18n="about.f2.value">Intern, Direktorat Akademik UNDIP</dd>
+                        </div>
+                        <div class="fact reveal" style="--delay: .2s">
+                            <dt><i class="fa-solid fa-store" aria-hidden="true"></i> <span data-i18n="about.f3.label">Bisnis</span></dt>
+                            <dd data-i18n="about.f3.value">Owner Tabaico Mentai (sejak 2021)</dd>
+                        </div>
+                        <div class="fact reveal" style="--delay: .25s">
+                            <dt><i class="fa-solid fa-camera" aria-hidden="true"></i> <span data-i18n="about.f4.label">Kreatif</span></dt>
+                            <dd>Co-Owner &amp; Food Blogger, Culinary Semarang</dd>
+                        </div>
+                        <div class="fact reveal" style="--delay: .3s">
+                            <dt><i class="fa-solid fa-microphone" aria-hidden="true"></i> Public Speaking</dt>
+                            <dd data-i18n="about.f5.value">Narasumber, MC acara universitas &amp; MC handling brand event</dd>
+                        </div>
+                    </dl>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             INTERESTS
+        ====================================================== -->
+        <section class="section interests" aria-labelledby="interests-title">
+            <div class="container">
+
+                <div class="section-head section-head-row reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-index">✦</span><span data-i18n="interests.eyebrow">Minat Saya</span></p>
+                        <h2 class="section-title" id="interests-title" data-i18n="interests.title">
+                            Bidang yang <em>menggerakkan</em> saya.
+                        </h2>
+                    </div>
+                    <p class="section-intro" data-i18n="interests.intro">
+                        Bidang yang paling saya minati dan terus saya pelajari,
+                        baik di perkuliahan maupun dalam praktik bisnis.
+                    </p>
+                </div>
+
+                <div class="interest-grid">
+
+                    <article class="interest-card is-wide is-dark reveal">
+                        <div class="interest-top">
+                            <span class="interest-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+                            <span class="interest-number">01</span>
+                        </div>
+                        <div>
+                            <h3>Business Development</h3>
+                            <p data-i18n="interests.c1">Merancang strategi agar sebuah ide dapat tumbuh menjadi bisnis yang berkelanjutan.</p>
+                        </div>
+                    </article>
+
+                    <article class="interest-card reveal" style="--delay: .1s">
+                        <div class="interest-top">
+                            <span class="interest-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></span>
+                            <span class="interest-number">02</span>
+                        </div>
+                        <h3>Entrepreneurship</h3>
+                    </article>
+
+                    <article class="interest-card reveal" style="--delay: .2s">
+                        <div class="interest-top">
+                            <span class="interest-icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></span>
+                            <span class="interest-number">03</span>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                    </article>
+
+                    <article class="interest-card is-sky reveal">
+                        <div class="interest-top">
+                            <span class="interest-icon"><i class="fa-solid fa-camera-retro" aria-hidden="true"></i></span>
+                            <span class="interest-number">04</span>
+                        </div>
+                        <h3>Content Creation</h3>
+                    </article>
+
+                    <article class="interest-card reveal" style="--delay: .1s">
+                        <div class="interest-top">
+                            <span class="interest-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></span>
+                            <span class="interest-number">05</span>
+                        </div>
+                        <h3>Creative Business</h3>
+                    </article>
+
+                    <article class="interest-card is-wide is-sun reveal" style="--delay: .2s">
+                        <div class="interest-top">
+                            <span class="interest-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>
+                            <span class="interest-number">06</span>
+                        </div>
+                        <div>
+                            <h3 data-i18n="interests.c6.title">Administrasi Bisnis</h3>
+                            <p data-i18n="interests.c6">Fondasi akademik saya di Administrasi Bisnis, FISIP Universitas Diponegoro.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             02 — LEARNING BY DOING (pengalaman detail dari CV)
+             Urutan: terbaru di atas. Kartu bisa dibuka untuk detail.
+        ====================================================== -->
+        <section id="experience" class="section experience">
+            <div class="container experience-grid">
+
+                <div class="experience-intro reveal">
+                    <p class="eyebrow"><span class="eyebrow-index">02</span><span data-i18n="exp.eyebrow">Pengalaman</span></p>
+                    <h2 class="section-title">Learning by <em>doing</em>.</h2>
+                    <p class="section-intro" data-i18n="exp.intro">
+                        Kemampuan saya tidak hanya terbentuk di ruang kuliah, tetapi juga melalui pekerjaan,
+                        bisnis, organisasi, dan kepanitiaan. Buka setiap kartu untuk melihat peran,
+                        tanggung jawab, dan keterampilan yang saya dapatkan.
+                    </p>
+
+                    <ul class="exp-stats">
+                        <li>
+                            <strong>2021</strong>
+                            <span data-i18n="exp.stat1">Mulai berbisnis</span>
+                        </li>
+                        <li>
+                            <strong>6</strong>
+                            <span data-i18n="exp.stat2">Peran kepanitiaan</span>
+                        </li>
+                        <li>
+                            <strong>2</strong>
+                            <span data-i18n="exp.stat3">Organisasi kampus</span>
+                        </li>
+                    </ul>
+
+                    <div class="filter-bar" role="group" data-i18n-attr="aria-label:exp.filterLabel" aria-label="Filter pengalaman">
+                        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="exp.f.all">Semua</button>
+                        <button type="button" class="filter-btn" data-filter="work" aria-pressed="false" data-i18n="exp.f.work">Pekerjaan</button>
+                        <button type="button" class="filter-btn" data-filter="business" aria-pressed="false" data-i18n="exp.f.business">Bisnis</button>
+                        <button type="button" class="filter-btn" data-filter="organization" aria-pressed="false" data-i18n="exp.f.org">Organisasi</button>
+                        <button type="button" class="filter-btn" data-filter="committee" aria-pressed="false" data-i18n="exp.f.committee">Kepanitiaan</button>
+                    </div>
+                </div>
+
+
+                <div class="timeline" id="timeline">
+
+                    <!-- 1. PIMNAS -->
+                    <article class="exp-item reveal" data-category="committee">
+                        <div class="exp-marker"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun">2026</span>
+                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
+                            </div>
+                            <h3 class="exp-role">VIP Liaison Officer</h3>
+                            <p class="exp-org" data-i18n="exp.pimnas.org">PIMNAS ke-39 · Universitas Diponegoro</p>
+                            <p class="exp-summary" data-i18n="exp.pimnas.sum">Mengoordinasikan pendampingan tamu VIP pada PIMNAS ke-39.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-pimnas">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-pimnas">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
+                                    <ul class="exp-list">
+                                        <li data-i18n="exp.pimnas.r1">Mengoordinasikan hubungan dan pendampingan tamu VIP.</li>
+                                        <li data-i18n="exp.pimnas.r2">Menjembatani komunikasi antara peserta, dosen, dan panitia penyelenggara.</li>
+                                        <li data-i18n="exp.pimnas.r3">Memastikan pendampingan tamu dan koordinasi acara berjalan lancar.</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li>Guest Relations</li>
+                                        <li data-i18n="sk.communication">Komunikasi</li>
+                                        <li data-i18n="sk.eventCoord">Koordinasi Acara</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. FISIP Business Investment 2026 -->
+                    <article class="exp-item is-compact reveal" data-category="committee">
+                        <div class="exp-marker"><i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun">2026</span>
+                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
+                            </div>
+                            <h3 class="exp-role">Staff Sponsorship</h3>
+                            <p class="exp-org" data-i18n="exp.fbi.org">FISIP Business Investment 2026 · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.fbi.sum">Bagian dari tim sponsorship yang mencari dukungan mitra untuk acara.</p>
+                        </div>
+                    </article>
+
+                    <!-- 3. Direktorat Akademik -->
+                    <article class="exp-item reveal" data-category="work">
+                        <div class="exp-marker"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun" data-i18n="exp.dir.period">Jun 2025 – Sekarang</span>
+                                <span class="chip-outline" data-i18n="exp.f.work">Pekerjaan</span>
+                            </div>
+                            <h3 class="exp-role">Intern, Assistant to the Academic Director's Secretary</h3>
+                            <p class="exp-org" data-i18n="exp.dir.org">Direktorat Akademik · Universitas Diponegoro</p>
+                            <p class="exp-summary" data-i18n="exp.dir.sum">Menangani administrasi harian dan surat-menyurat resmi di Direktorat Akademik UNDIP.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-dir">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-dir">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
+                                    <ul class="exp-list">
+                                        <li data-i18n="exp.dir.r1">Menangani administrasi harian, dokumen resmi, dan surat-menyurat.</li>
+                                        <li data-i18n="exp.dir.r2">Berkoordinasi dengan pemangku kepentingan internal dan eksternal.</li>
+                                        <li data-i18n="exp.dir.r3">Menjaga sistem pengarsipan tetap tertata.</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.contrib">Kontribusi lain</h4>
+                                    <ul class="exp-list">
+                                        <li data-i18n="exp.dir.c1">Bertugas sebagai MC di sejumlah acara Direktorat Akademik UNDIP (lihat bagian MC).</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li data-i18n="sk.admin">Administrasi</li>
+                                        <li data-i18n="sk.correspondence">Korespondensi</li>
+                                        <li data-i18n="sk.archiving">Pengarsipan</li>
+                                        <li data-i18n="sk.stakeholder">Koordinasi Stakeholder</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. KSB UNDIP -->
+                    <article class="exp-item reveal" data-category="organization">
+                        <div class="exp-marker"><i class="fa-solid fa-file-signature" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun">2025</span>
+                                <span class="chip-outline" data-i18n="exp.f.org">Organisasi</span>
+                            </div>
+                            <h3 class="exp-role" data-i18n="exp.ksb.role">Sekretaris Umum</h3>
+                            <p class="exp-org">Business Study Class (KSB) · Universitas Diponegoro</p>
+                            <p class="exp-summary" data-i18n="exp.ksb.sum">Mengelola administrasi, dokumentasi, dan anggaran organisasi.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-ksb">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-ksb">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
+                                    <ul class="exp-list">
+                                        <li data-i18n="exp.ksb.r1">Mengelola administrasi, dokumentasi, dan penganggaran organisasi.</li>
+                                        <li data-i18n="exp.ksb.r2">Menjadi penghubung antara mahasiswa dan dosen.</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li data-i18n="sk.admin">Administrasi</li>
+                                        <li data-i18n="sk.documentation">Dokumentasi</li>
+                                        <li data-i18n="sk.budgeting">Penganggaran</li>
+                                        <li data-i18n="sk.communication">Komunikasi</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. FISIP Shark Tank 2025 -->
+                    <article class="exp-item is-compact reveal" data-category="committee">
+                        <div class="exp-marker"><i class="fa-solid fa-sack-dollar" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun">2025</span>
+                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
+                            </div>
+                            <h3 class="exp-role" data-i18n="exp.shark.role">Koordinator Sponsorship &amp; Fundraising</h3>
+                            <p class="exp-org" data-i18n="exp.shark.org">FISIP Shark Tank 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.shark.sum">Mengoordinasikan tim sponsorship dan penggalangan dana untuk acara.</p>
+                        </div>
+                    </article>
+
+                    <!-- 6. FISIP Fashion Week 2025 -->
+                    <article class="exp-item is-compact reveal" data-category="committee">
+                        <div class="exp-marker"><i class="fa-solid fa-shirt" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun">2025</span>
+                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
+                            </div>
+                            <h3 class="exp-role">Project Officer</h3>
+                            <p class="exp-org" data-i18n="exp.fw.org">FISIP Fashion Week 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.fw.sum">Bertanggung jawab atas perencanaan dan pelaksanaan project acara.</p>
+                        </div>
+                    </article>
+
+                    <!-- 7. Badan Usaha Milik BEM FISIP 2025 -->
+                    <article class="exp-item is-compact reveal" data-category="committee">
+                        <div class="exp-marker"><i class="fa-solid fa-shop" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun">2025</span>
+                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
+                            </div>
+                            <h3 class="exp-role">Project Officer</h3>
+                            <p class="exp-org" data-i18n="exp.bum.org">Badan Usaha Milik BEM FISIP UNDIP 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.bum.sum">Bertanggung jawab atas perencanaan dan pelaksanaan project unit usaha BEM.</p>
+                        </div>
+                    </article>
+
+                    <!-- 8. Ekonomi Kreatif BEM FISIP UNDIP -->
+                    <article class="exp-item reveal" data-category="organization">
+                        <div class="exp-marker"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+                        <div class="exp-card is-highlight">
+                            <div class="exp-meta">
+                                <span class="chip-sun">2024 – 2025</span>
+                                <span class="chip-outline" data-i18n="exp.f.org">Organisasi</span>
+                            </div>
+                            <h3 class="exp-role">Staff, Business &amp; Development</h3>
+                            <p class="exp-org" data-i18n="exp.ek.org">Ekonomi Kreatif · BEM FISIP Universitas Diponegoro</p>
+                            <p class="exp-summary" data-i18n="exp.ek.sum">Mendukung program kewirausahaan mahasiswa dan proyek pengembangan bisnis.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-ek">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-ek">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.growth">Perkembangan peran</h4>
+                                    <ol class="role-steps">
+                                        <li>
+                                            <span class="step-year">2024</span>
+                                            <span class="step-role">Intern</span>
+                                        </li>
+                                        <li>
+                                            <span class="step-year">2025</span>
+                                            <span class="step-role">Staff, Business &amp; Development</span>
+                                        </li>
+                                    </ol>
+                                    <h4 data-i18n="exp.h.programs">Program kerja &amp; kepanitiaan</h4>
+                                    <ul class="exp-list">
+                                        <li>Staff Sponsorship — FISIP Business Investment 2026</li>
+                                        <li data-i18n="exp.ek.p2">Koordinator Sponsorship &amp; Fundraising — FISIP Shark Tank 2025</li>
+                                        <li>Project Officer — FISIP Fashion Week 2025</li>
+                                        <li data-i18n="exp.ek.p4">Project Officer — Badan Usaha Milik BEM FISIP UNDIP 2025</li>
+                                        <li data-i18n="exp.ek.p5">Koordinator Divisi Acara — FISIP Business Bootcamp</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.results">Hasil &amp; pengakuan</h4>
+                                    <ul class="exp-list is-awards">
+                                        <li>Best Staff Economic Creative — BEM FISIP UNDIP 2025</li>
+                                        <li>Best Economic Creative Division Award — BEM UNDIP 2025</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li>Entrepreneurship</li>
+                                        <li>Business Development</li>
+                                        <li>Sponsorship</li>
+                                        <li>Event Management</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 9. Culinary Semarang -->
+                    <article class="exp-item reveal" data-category="business">
+                        <div class="exp-marker"><i class="fa-solid fa-bowl-food" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun" data-i18n="exp.cs.period">2024 – Sekarang</span>
+                                <span class="chip-outline" data-i18n="exp.f.business">Bisnis</span>
+                            </div>
+                            <h3 class="exp-role">Co-Owner &amp; Food Blogger</h3>
+                            <p class="exp-org">Culinary Semarang</p>
+                            <p class="exp-summary" data-i18n="exp.cs.sum">Mempromosikan bisnis kuliner lokal di Semarang melalui konten yang menarik.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-cs">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-cs">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
+                                    <ul class="exp-list">
+                                        <li data-i18n="exp.cs.r1">Membuat konten kuliner untuk mempromosikan bisnis F&amp;B lokal di Semarang.</li>
+                                        <li data-i18n="exp.cs.r2">Menyusun strategi media sosial.</li>
+                                        <li data-i18n="exp.cs.r3">Menjalin kolaborasi dengan mitra untuk memperluas jangkauan dan visibilitas brand.</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li>Content Creation</li>
+                                        <li>Social Media Strategy</li>
+                                        <li>Partnership</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 10. Tabaico Mentai -->
+                    <article class="exp-item reveal" data-category="business">
+                        <div class="exp-marker"><i class="fa-solid fa-store" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <span class="chip-sun" data-i18n="exp.tm.period">2021 – Sekarang</span>
+                                <span class="chip-outline" data-i18n="exp.f.business">Bisnis</span>
+                            </div>
+                            <h3 class="exp-role">Owner</h3>
+                            <p class="exp-org">Tabaico Mentai</p>
+                            <p class="exp-summary" data-i18n="exp.tm.sum">Mendirikan dan menjalankan bisnis mentai rice, mentai cake, dan dimsum.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-tm">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-tm">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
+                                    <ul class="exp-list">
+                                        <li data-i18n="exp.tm.r1">Mendirikan dan mengelola bisnis kuliner sejak 2021.</li>
+                                        <li data-i18n="exp.tm.r2">Mengawasi pengembangan produk dan quality control.</li>
+                                        <li data-i18n="exp.tm.r3">Mengelola branding, pemasaran, operasional, dan perencanaan keuangan.</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li>Product Development</li>
+                                        <li>Marketing</li>
+                                        <li>Financial Planning</li>
+                                        <li>Quality Control</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 11. FISIP Business Bootcamp (tahun belum tercantum di CV) -->
+                    <article class="exp-item is-compact reveal" data-category="committee">
+                        <div class="exp-marker"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
+                        <div class="exp-card">
+                            <div class="exp-meta">
+                                <!-- LENGKAPI: tambahkan tahun, misal <span class="chip-sun">2025</span> -->
+                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
+                            </div>
+                            <h3 class="exp-role" data-i18n="exp.bb.role">Koordinator Divisi Acara</h3>
+                            <p class="exp-org" data-i18n="exp.bb.org">FISIP Business Bootcamp · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.bb.sum">Mengoordinasikan divisi acara dalam perencanaan dan pelaksanaan kegiatan.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             03 — MC & PUBLIC SPEAKING
+             Foto dokumentasi bisa ditambahkan nanti di folder assets.
+        ====================================================== -->
+        <section id="mc" class="section mc">
+
+            <span class="mc-spotlight" aria-hidden="true"></span>
+            <span class="mc-watermark" aria-hidden="true">On Stage</span>
+
+            <div class="container">
+
+                <div class="section-head section-head-row reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-index">03</span>MC &amp; Public Speaking</p>
+                        <h2 class="section-title" data-i18n="mc.title">
+                            Memandu <em>panggung</em>, menjaga alur acara.
+                        </h2>
+                    </div>
+                    <p class="section-intro" data-i18n="mc.intro">
+                        Pengalaman saya sebagai narasumber, MC di acara resmi universitas,
+                        serta menangani kebutuhan MC dan materi kreatif untuk brand event.
+                    </p>
+                </div>
+
+                <ul class="mc-stats reveal">
+                    <li><strong>1</strong><span data-i18n="mc.stat0">Sesi narasumber</span></li>
+                    <li><strong>4</strong><span data-i18n="mc.stat1">Acara dipandu</span></li>
+                    <li><strong>2025–2026</strong><span data-i18n="mc.stat2">Periode</span></li>
+                    <li><strong>3</strong><span data-i18n="mc.stat3">Penyelenggara</span></li>
+                </ul>
+
+                <div class="mc-grid">
+
+                    <!-- Kartu utama: Narasumber -->
+                    <article class="mc-card is-featured reveal">
+                        <div class="mc-card-top">
+                            <span class="mc-icon"><i class="fa-solid fa-person-chalkboard" aria-hidden="true"></i></span>
+                            <span class="mc-year">2026</span>
+                        </div>
+                        <p class="mc-label" data-i18n="mc.sp.label">Narasumber</p>
+                        <h3>Oseprenuer 2026</h3>
+                        <p class="mc-topic"><span data-i18n="mc.sp.topicLabel">Materi</span> “Building Your Brand”</p>
+                        <dl class="mc-info">
+                            <div>
+                                <dt data-i18n="mc.organizer">Penyelenggara</dt>
+                                <dd>HIMAOSE FPIK UNDIP</dd>
+                            </div>
+                            <div>
+                                <dt data-i18n="mc.role">Peran</dt>
+                                <dd data-i18n="mc.sp.role">Narasumber</dd>
+                            </div>
+                        </dl>
+                        <p data-i18n="mc.sp.desc">
+                            Menjadi narasumber dan membawakan materi tentang cara membangun brand.
+                        </p>
+                    </article>
+
+
+                    <article class="mc-card reveal" style="--delay: .1s">
+                        <div class="mc-card-top">
+                            <span class="mc-icon"><i class="fa-solid fa-microphone" aria-hidden="true"></i></span>
+                            <span class="mc-year">2026</span>
+                        </div>
+                        <p class="mc-label">Workshop</p>
+                        <h3 data-i18n="mc.e2.title">Workshop Penyusunan Instrumen dan Asesor RPL Program Studi Batch-2 Universitas Diponegoro</h3>
+                        <p class="mc-meta"><span data-i18n="mc.dir">Direktorat Akademik UNDIP</span> · Master of Ceremony</p>
+                        <p data-i18n="mc.workshop.desc">Memandu rangkaian acara workshop sebagai MC.</p>
+                    </article>
+
+                    <article class="mc-card reveal" style="--delay: .15s">
+                        <div class="mc-card-top">
+                            <span class="mc-icon"><i class="fa-solid fa-microphone" aria-hidden="true"></i></span>
+                            <span class="mc-year">2026</span>
+                        </div>
+                        <p class="mc-label">Workshop</p>
+                        <h3 data-i18n="mc.e3.title">Workshop Modul dan Implementasi RPS MKWU Bahasa Inggris</h3>
+                        <p class="mc-meta"><span data-i18n="mc.dir">Direktorat Akademik UNDIP</span> · Master of Ceremony</p>
+                        <p data-i18n="mc.workshop.desc">Memandu rangkaian acara workshop sebagai MC.</p>
+                    </article>
+
+                    <article class="mc-card reveal" style="--delay: .2s">
+                        <div class="mc-card-top">
+                            <span class="mc-icon"><i class="fa-solid fa-microphone" aria-hidden="true"></i></span>
+                            <span class="mc-year">2026</span>
+                        </div>
+                        <p class="mc-label">Workshop</p>
+                        <h3 data-i18n="mc.e4.title">Workshop Modul dan Implementasi RPS MKWU Agama Islam</h3>
+                        <p class="mc-meta"><span data-i18n="mc.dir">Direktorat Akademik UNDIP</span> · Master of Ceremony</p>
+                        <p data-i18n="mc.workshop.desc">Memandu rangkaian acara workshop sebagai MC.</p>
+                    </article>
+
+                    <article class="mc-card reveal" style="--delay: .25s">
+                        <div class="mc-card-top">
+                            <span class="mc-icon"><i class="fa-solid fa-microphone" aria-hidden="true"></i></span>
+                            <span class="mc-year">2025</span>
+                        </div>
+                        <p class="mc-label" data-i18n="mc.e5.label">Kunjungan Kerja</p>
+                        <h3 data-i18n="mc.e5.title">Kunjungan Kerja Universitas Tadulako Palu</h3>
+                        <p class="mc-meta"><span data-i18n="mc.dir">Direktorat Akademik UNDIP</span> · Master of Ceremony</p>
+                        <p data-i18n="mc.e5.desc">Memandu jalannya acara kunjungan kerja.</p>
+                    </article>
+
+                    <!-- Kartu lebar: MC Handling -->
+                    <article class="mc-card is-wide reveal">
+                        <div class="mc-wide-main">
+                            <div class="mc-card-top">
+                                <span class="mc-icon"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i></span>
+                                <span class="mc-year" data-i18n="mc.e1.date">September 2025</span>
+                            </div>
+                            <p class="mc-label">Brand Event · MC Handling</p>
+                            <h3>Bersama Bersoeara by Dji Sam Soe</h3>
+                            <dl class="mc-info">
+                                <div>
+                                    <dt data-i18n="mc.organizer">Penyelenggara</dt>
+                                    <dd>Belati Studio</dd>
+                                </div>
+                                <div>
+                                    <dt data-i18n="mc.role">Peran</dt>
+                                    <dd>MC Handling &amp; Creative Staff</dd>
+                                </div>
+                            </dl>
+                        </div>
+                        <div class="mc-wide-side">
+                            <p data-i18n="mc.e1.desc">
+                                Menangani kebutuhan MC acara, mulai dari booking MC dan briefing hingga
+                                mengarahkan MC selama acara layaknya LO. Sekaligus menjadi creative staff
+                                yang membantu membuat poster acara, cue card, dan materi pendukung lainnya.
+                            </p>
+                            <ul class="mc-tags">
+                                <li data-i18n="mc.t1">Booking MC</li>
+                                <li data-i18n="mc.t2">Briefing MC</li>
+                                <li data-i18n="mc.t3">Pendampingan MC (LO)</li>
+                                <li data-i18n="mc.t4">Poster Acara</li>
+                                <li>Cue Card</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             04 — SELECTED PROJECTS
+             Setiap folder membuka halaman galeri (project.html).
+        ====================================================== -->
+        <section id="projects" class="section projects">
+            <div class="container">
+
+                <div class="section-head section-head-row reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-index">04</span><span data-i18n="projects.eyebrow">Proyek Pilihan</span></p>
+                        <h2 class="section-title" data-i18n="projects.title">
+                            Karya yang saya <em>banggakan</em>.
+                        </h2>
+                    </div>
+                    <p class="section-intro" data-i18n="projects.intro">
+                        Beberapa project yang merepresentasikan pengalaman saya. Klik folder
+                        untuk membuka galeri dan detail lengkapnya.
+                    </p>
+                </div>
+
+
+                <!-- Folder proyek: dibuat otomatis oleh script.js dari projects-data.js.
+                     Untuk mengubah teks atau foto, edit file projects-data.js -->
+                <div class="folder-grid reveal" id="folder-grid"></div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             05 — ACHIEVEMENTS & AWARDS
+             Sertifikat/foto penghargaan bisa ditambahkan nanti di folder assets.
+        ====================================================== -->
+        <section id="achievements" class="section achievements">
+            <div class="container">
+
+                <div class="section-head section-head-row reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-index">05</span><span data-i18n="ach.eyebrow">Prestasi</span></p>
+                        <h2 class="section-title" data-i18n="ach.title">
+                            Prestasi &amp; <em>Penghargaan</em>.
+                        </h2>
+                    </div>
+                    <p class="section-intro" data-i18n="ach.intro">
+                        Pengakuan atas kontribusi di organisasi, prestasi olahraga, dan peran akademik.
+                    </p>
+                </div>
+
+                <div class="award-grid">
+
+                    <article class="award-card is-featured reveal">
+                        <div class="award-top">
+                            <span class="award-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></span>
+                            <span class="award-level" data-i18n="ach.level.univ">Tingkat Universitas</span>
+                        </div>
+                        <span class="award-year">2025</span>
+                        <h3>Best Economic Creative Division Award</h3>
+                        <p class="award-org">BEM UNDIP</p>
+                        <p data-i18n="ach.a1.desc">Penghargaan divisi Ekonomi Kreatif terbaik dari BEM UNDIP.</p>
+                    </article>
+
+                    <article class="award-card reveal" style="--delay: .1s">
+                        <div class="award-top">
+                            <span class="award-icon"><i class="fa-solid fa-medal" aria-hidden="true"></i></span>
+                            <span class="award-level" data-i18n="ach.level.faculty">Tingkat Fakultas</span>
+                        </div>
+                        <span class="award-year">2025</span>
+                        <h3>Best Staff Economic Creative</h3>
+                        <p class="award-org">BEM FISIP UNDIP</p>
+                        <p data-i18n="ach.a2.desc">Terpilih sebagai staf terbaik Ekonomi Kreatif BEM FISIP UNDIP.</p>
+                    </article>
+
+                    <article class="award-card reveal" style="--delay: .15s">
+                        <div class="award-top">
+                            <span class="award-icon"><i class="fa-solid fa-table-tennis-paddle-ball" aria-hidden="true"></i></span>
+                            <span class="award-level" data-i18n="ach.level.champ">2× Juara</span>
+                        </div>
+                        <span class="award-year">2025 · 2026</span>
+                        <h3 data-i18n="ach.a3.title">Juara 1 Badminton Ganda Putri</h3>
+                        <p class="award-org">FISIP MARS by Soraya BEM FISIP UNDIP</p>
+                        <p data-i18n="ach.a3.desc">Meraih juara pertama dua tahun berturut-turut.</p>
+                    </article>
+
+                    <article class="award-card is-wide reveal" style="--delay: .2s">
+                        <div class="award-top">
+                            <span class="award-icon"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></span>
+                            <span class="award-level" data-i18n="ach.level.academic">Peran Akademik</span>
+                        </div>
+                        <span class="award-year">2026</span>
+                        <h3 data-i18n="ach.a4.title">Tutor Statistika UTS (Semester 4)</h3>
+                        <p class="award-org">Saung Belajar by HMPS AB FISIP UNDIP</p>
+                        <p data-i18n="ach.a4.desc">Menjadi tutor statistika untuk persiapan Ujian Tengah Semester mahasiswa semester 4.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             06 — SKILLS
+        ====================================================== -->
+        <section id="skills" class="section skills">
+            <div class="container">
+
+                <div class="section-head section-head-row reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-index">06</span><span data-i18n="skills.eyebrow">Keahlian</span></p>
+                        <h2 class="section-title" data-i18n="skills.title">
+                            Keahlian &amp; <em>toolkit</em>.
+                        </h2>
+                    </div>
+                    <p class="section-intro" data-i18n="skills.intro">
+                        Kemampuan yang saya bangun melalui perkuliahan, pekerjaan, bisnis,
+                        organisasi, dan pembuatan konten.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card reveal">
+                        <div class="skill-head">
+                            <span class="skill-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>
+                            <h3 data-i18n="skills.c1">Bisnis &amp; Administrasi</h3>
+                        </div>
+                        <ul class="chip-list">
+                            <li>Business Development</li>
+                            <li>Entrepreneurship</li>
+                            <li data-i18n="sk.financialPlanning">Perencanaan Keuangan</li>
+                            <li>Event Management</li>
+                            <li data-i18n="sk.docPrep">Penyusunan Dokumen</li>
+                            <li data-i18n="sk.corrArch">Korespondensi &amp; Pengarsipan</li>
+                            <li data-i18n="sk.stakeholder">Koordinasi Stakeholder</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card reveal" style="--delay: .1s">
+                        <div class="skill-head">
+                            <span class="skill-icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></span>
+                            <h3>Digital Marketing &amp; Content Creation</h3>
+                        </div>
+                        <ul class="chip-list">
+                            <li>Marketing</li>
+                            <li>Branding</li>
+                            <li>Social Media Strategy</li>
+                            <li>Content Creation</li>
+                            <li data-i18n="sk.photo">Fotografi</li>
+                            <li data-i18n="sk.video">Videografi</li>
+                        </ul>
+                        <p class="skill-note" data-i18n="skills.c2.note">Foto &amp; video untuk dokumentasi, iklan, company profile, dan foto produk.</p>
+                    </article>
+
+                    <article class="skill-card is-gradient reveal">
+                        <div class="skill-head">
+                            <span class="skill-icon"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span>
+                            <h3>Design &amp; Creative Tools</h3>
+                        </div>
+                        <ul class="tool-list">
+                            <li>
+                                <img src="assets/tools/canva.webp" alt="" width="68" height="68" loading="lazy">
+                                <span>Canva</span>
+                            </li>
+                            <li>
+                                <img src="assets/tools/ibispaint.webp" alt="" width="68" height="68" loading="lazy">
+                                <span>ibisPaint</span>
+                            </li>
+                            <li>
+                                <img src="assets/tools/capcut.webp" alt="" width="68" height="68" loading="lazy">
+                                <span>CapCut</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card reveal" style="--delay: .1s">
+                        <div class="skill-head">
+                            <span class="skill-icon"><i class="fa-solid fa-table-cells" aria-hidden="true"></i></span>
+                            <h3>Microsoft Office &amp; Data Processing</h3>
+                        </div>
+                        <ul class="chip-list">
+                            <li>Microsoft Excel</li>
+                            <li>Google Sheets</li>
+                            <li>Microsoft Word · Advanced</li>
+                            <li>Google Docs · Advanced</li>
+                        </ul>
+                        <p class="skill-note"><span data-i18n="skills.c4.note">Rumus</span>: VLOOKUP, XLOOKUP, HLOOKUP, IF, IFS, SUMIF, SUMIFS</p>
+                    </article>
+
+                    <article class="skill-card is-wide is-soft reveal">
+                        <div class="skill-head">
+                            <span class="skill-icon"><i class="fa-solid fa-language" aria-hidden="true"></i></span>
+                            <h3 data-i18n="skills.c5">Bahasa &amp; Soft Skills</h3>
+                        </div>
+                        <div class="skill-columns">
+                            <div>
+                                <h4 data-i18n="skills.lang">Bahasa</h4>
+                                <ul class="level-list">
+                                    <li><span data-i18n="skills.indonesian">Bahasa Indonesia</span><span class="level" data-i18n="skills.native">Penutur asli</span></li>
+                                    <li><span data-i18n="skills.english">Bahasa Inggris</span><span class="level" data-i18n="skills.intermediate">Menengah</span></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 data-i18n="skills.advanced">Soft skills · Mahir</h4>
+                                <ul class="chip-list">
+                                    <li data-i18n="sk.teamwork">Kerja Sama Tim</li>
+                                    <li data-i18n="sk.time">Manajemen Waktu</li>
+                                    <li data-i18n="sk.adapt">Adaptabilitas</li>
+                                    <li data-i18n="sk.resp">Tanggung Jawab</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 data-i18n="skills.inter">Soft skills · Menengah</h4>
+                                <ul class="chip-list">
+                                    <li data-i18n="sk.leadership">Kepemimpinan</li>
+                                    <li>Mentoring &amp; Coaching</li>
+                                    <li data-i18n="sk.creativity">Kreativitas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             07 — CONTACT
+        ====================================================== -->
+        <section id="contact" class="section contact">
+            <div class="container contact-grid">
+
+                <div class="contact-text reveal">
+                    <p class="eyebrow"><span class="eyebrow-index">07</span><span data-i18n="contact.eyebrow">Mari Terhubung</span></p>
+                    <h2 class="section-title" data-i18n="contact.title">
+                        Mari ciptakan sesuatu yang <em>bermakna</em> bersama.
+                    </h2>
+                    <p class="section-intro" data-i18n="contact.intro">
+                        Terbuka untuk kolaborasi, project, internship, peluang bisnis,
+                        dan kolaborasi konten.
+                    </p>
+                    <ul class="open-list">
+                        <li data-i18n="contact.o1">Kolaborasi</li>
+                        <li>Project</li>
+                        <li>Internship</li>
+                        <li data-i18n="contact.o4">Peluang Bisnis</li>
+                        <li data-i18n="contact.o5">Kolaborasi Konten</li>
+                    </ul>
+                </div>
+
+                <div class="contact-cards">
+
+                    <a href="https://instagram.com/caca_rully" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+                        <span class="contact-icon"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+                        <span class="contact-label">
+                            <strong>Instagram</strong>
+                            <small>@caca_rully</small>
+                        </span>
+                        <i class="fa-solid fa-arrow-right contact-arrow" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/mazayarully" target="_blank" rel="noopener noreferrer" class="contact-card reveal" style="--delay: .1s">
+                        <span class="contact-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+                        <span class="contact-label">
+                            <strong>LinkedIn</strong>
+                            <small>in/mazayarully</small>
+                        </span>
+                        <i class="fa-solid fa-arrow-right contact-arrow" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="mailto:fitriafasya18@gmail.com" class="contact-card reveal" style="--delay: .2s">
+                        <span class="contact-icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></span>
+                        <span class="contact-label">
+                            <strong>Email</strong>
+                            <small>fitriafasya18@gmail.com</small>
+                        </span>
+                        <i class="fa-solid fa-arrow-right contact-arrow" aria-hidden="true"></i>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="#home" class="logo" aria-label="Mazaya Rully Fitriafasya — Home"><span class="logo-mark" aria-hidden="true">MR<em>F</em></span></a>
+            <p>© <span id="year">2026</span> Mazaya Rully Fitriafasya. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></p>
+            <a href="#home" class="back-to-top">
+                <span data-i18n="footer.top">Kembali ke atas</span> <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
     </footer>
 
 
+    <!-- Kamus terjemahan EN harus dimuat sebelum script.js -->
+    <script src="lang.js"></script>
+    <script src="projects-data.js"></script>
     <script src="script.js"></script>
 
 </body>
