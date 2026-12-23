@@ -33,11 +33,11 @@
 :root {
     /* Palet utama */
     --white: #FFFFFF;
-    --sun: #F2A900;
-    --ocean: #003087;
-    --sand: #FFE264;
-    --sky: #307FE2;
-    --midnight: #00205B;
+    --sun: #A74B5C;
+    --ocean: #2C2928;
+    --sand: #C37987;
+    --sky: #8F8683;
+    --midnight: #1E1B1B;
     --black: #000000;
 
     /* Font */
@@ -59,60 +59,60 @@
     color-scheme: light;
 
     --bg: var(--white);
-    --bg-alt: #F4F7FC;
+    --bg-alt: #F8F8F8;
     --bg-sand: var(--sand);
 
     --surface: var(--white);
-    --surface-soft: #F4F7FC;
-    --surface-hover: #FFF8E1;
+    --surface-soft: #F8F8F8;
+    --surface-hover: #F3EEED;
 
     --heading: var(--midnight);
     --text: var(--midnight);
-    --text-muted: rgba(0, 32, 91, 0.74);
-    --line: rgba(0, 32, 91, 0.12);
+    --text-muted: rgba(30, 27, 27, 0.74);
+    --line: rgba(30, 27, 27, 0.12);
 
     --accent-text: var(--ocean);           /* eyebrow, teks aksen */
     --em-color: var(--ocean);
-    --em-highlight: rgba(242, 169, 0, 0.42);
+    --em-highlight: rgba(167, 75, 92, 0.42);
 
-    --icon-bg: rgba(48, 127, 226, 0.12);
+    --icon-bg: rgba(143, 134, 131, 0.12);
     --icon-fg: var(--ocean);
 
-    --tag-bg: rgba(48, 127, 226, 0.1);
-    --tag-border: rgba(48, 127, 226, 0.3);
+    --tag-bg: rgba(143, 134, 131, 0.1);
+    --tag-border: rgba(143, 134, 131, 0.3);
 
-    --shadow-card: 0 24px 48px -24px rgba(0, 32, 91, 0.3);
+    --shadow-card: 0 24px 48px -24px rgba(30, 27, 27, 0.3);
 
     --nav-text: var(--midnight);
-    --nav-text-muted: rgba(0, 32, 91, 0.75);
-    --nav-pill: rgba(0, 32, 91, 0.04);
-    --nav-border: rgba(0, 32, 91, 0.12);
+    --nav-text-muted: rgba(30, 27, 27, 0.75);
+    --nav-pill: rgba(30, 27, 27, 0.04);
+    --nav-border: rgba(30, 27, 27, 0.12);
     --nav-scrolled: rgba(255, 255, 255, 0.88);
     --nav-dropdown: var(--white);
 
     --hero-bg:
-        radial-gradient(50% 60% at 88% 22%, rgba(255, 226, 100, 0.55), transparent 65%),
-        radial-gradient(40% 55% at 0% 100%, rgba(48, 127, 226, 0.16), transparent 70%),
-        linear-gradient(170deg, var(--white) 0%, #F4F7FC 100%);
+        radial-gradient(50% 60% at 88% 22%, rgba(195, 121, 135, 0.55), transparent 65%),
+        radial-gradient(40% 55% at 0% 100%, rgba(143, 134, 131, 0.16), transparent 70%),
+        linear-gradient(170deg, var(--white) 0%, #F8F8F8 100%);
     --hero-sub: var(--ocean);
-    --hero-text: rgba(0, 32, 91, 0.74);
-    --pill-bg: rgba(0, 32, 91, 0.04);
-    --pill-border: rgba(0, 32, 91, 0.16);
-    --ghost-border: rgba(0, 32, 91, 0.3);
+    --hero-text: rgba(30, 27, 27, 0.74);
+    --pill-bg: rgba(30, 27, 27, 0.04);
+    --pill-border: rgba(30, 27, 27, 0.16);
+    --ghost-border: rgba(30, 27, 27, 0.3);
     --ghost-text: var(--midnight);
     --ghost-hover-bg: var(--midnight);
     --ghost-hover-text: var(--white);
 
     --photo-border: var(--white);
-    --orbit: rgba(0, 48, 135, 0.25);
-    --photo-glow: rgba(48, 127, 226, 0.28);
+    --orbit: rgba(44, 41, 40, 0.25);
+    --photo-glow: rgba(143, 134, 131, 0.28);
 
     --marker-bg: var(--white);
     --filter-bg: var(--white);
 
-    --stat-gradient: linear-gradient(140deg, var(--white) 0%, #EAF2FD 100%);
-    --award-gradient: linear-gradient(160deg, var(--white) 0%, #FFF7DC 100%);
-    --soft-gradient: linear-gradient(120deg, var(--white) 0%, #F4F7FC 45%, #FFF3C4 100%);
+    --stat-gradient: linear-gradient(140deg, var(--white) 0%, #F4F3F3 100%);
+    --award-gradient: linear-gradient(160deg, var(--white) 0%, #F1EBEA 100%);
+    --soft-gradient: linear-gradient(120deg, var(--white) 0%, #F8F8F8 45%, #E7DEDC 100%);
 }
 
 
@@ -121,13 +121,13 @@
     color-scheme: dark;
 
     /* latar lebih gelap dari kartu agar kartu "terangkat" */
-    --bg: #050D2B;
-    --bg-alt: #081638;
-    --bg-sand: #081638;
+    --bg: #100E0E;
+    --bg-alt: #151313;
+    --bg-sand: #151313;
 
-    --surface: rgba(0, 48, 135, 0.42);
+    --surface: rgba(44, 41, 40, 0.42);
     --surface-soft: rgba(255, 255, 255, 0.06);
-    --surface-hover: rgba(242, 169, 0, 0.12);
+    --surface-hover: rgba(167, 75, 92, 0.12);
 
     --heading: var(--white);
     --text: var(--white);
@@ -138,11 +138,11 @@
     --em-color: var(--sun);
     --em-highlight: transparent;
 
-    --icon-bg: rgba(242, 169, 0, 0.14);
+    --icon-bg: rgba(167, 75, 92, 0.14);
     --icon-fg: var(--sun);
 
-    --tag-bg: rgba(48, 127, 226, 0.18);
-    --tag-border: rgba(48, 127, 226, 0.42);
+    --tag-bg: rgba(143, 134, 131, 0.18);
+    --tag-border: rgba(143, 134, 131, 0.42);
 
     --shadow-card: 0 24px 48px -24px rgba(0, 0, 0, 0.6);
 
@@ -150,13 +150,13 @@
     --nav-text-muted: rgba(255, 255, 255, 0.8);
     --nav-pill: rgba(255, 255, 255, 0.06);
     --nav-border: rgba(255, 255, 255, 0.12);
-    --nav-scrolled: rgba(5, 13, 43, 0.88);
-    --nav-dropdown: #0A1A4A;
+    --nav-scrolled: rgba(16, 14, 14, 0.88);
+    --nav-dropdown: #1B1919;
 
     --hero-bg:
-        radial-gradient(55% 60% at 82% 30%, rgba(48, 127, 226, 0.36), transparent 65%),
-        radial-gradient(45% 55% at 0% 100%, rgba(74, 92, 255, 0.28), transparent 70%),
-        linear-gradient(160deg, #0B1E5C 0%, #061238 55%, #030A22 100%);
+        radial-gradient(55% 60% at 82% 30%, rgba(143, 134, 131, 0.36), transparent 65%),
+        radial-gradient(45% 55% at 0% 100%, rgba(169, 162, 160, 0.28), transparent 70%),
+        linear-gradient(160deg, #221F1E 0%, #141312 55%, #0C0B0B 100%);
     --hero-sub: var(--sun);
     --hero-text: rgba(255, 255, 255, 0.74);
     --pill-bg: rgba(255, 255, 255, 0.05);
@@ -166,16 +166,16 @@
     --ghost-hover-bg: var(--white);
     --ghost-hover-text: var(--midnight);
 
-    --photo-border: #0A1A4A;
+    --photo-border: #1B1919;
     --orbit: rgba(255, 255, 255, 0.22);
-    --photo-glow: rgba(48, 127, 226, 0.5);
+    --photo-glow: rgba(143, 134, 131, 0.5);
 
-    --marker-bg: #050D2B;
+    --marker-bg: #100E0E;
     --filter-bg: rgba(255, 255, 255, 0.04);
 
-    --stat-gradient: linear-gradient(140deg, rgba(0, 48, 135, 0.7) 0%, rgba(48, 127, 226, 0.22) 100%);
-    --award-gradient: linear-gradient(160deg, rgba(0, 48, 135, 0.6) 0%, rgba(0, 32, 91, 0.35) 100%);
-    --soft-gradient: linear-gradient(120deg, rgba(0, 48, 135, 0.55) 0%, rgba(48, 127, 226, 0.18) 60%, rgba(242, 169, 0, 0.14) 100%);
+    --stat-gradient: linear-gradient(140deg, rgba(44, 41, 40, 0.7) 0%, rgba(143, 134, 131, 0.22) 100%);
+    --award-gradient: linear-gradient(160deg, rgba(44, 41, 40, 0.6) 0%, rgba(30, 27, 27, 0.35) 100%);
+    --soft-gradient: linear-gradient(120deg, rgba(44, 41, 40, 0.55) 0%, rgba(143, 134, 131, 0.18) 60%, rgba(167, 75, 92, 0.14) 100%);
 }
 
 
@@ -309,7 +309,7 @@ button {
 
 .btn-primary:hover {
     background-color: var(--sand);
-    box-shadow: 0 14px 30px -12px rgba(242, 169, 0, 0.7);
+    box-shadow: 0 14px 30px -12px rgba(167, 75, 92, 0.7);
 }
 
 .btn-ghost {
@@ -391,11 +391,11 @@ button {
     color: var(--white);
     background:
         var(--grain) 0 0 / 120px 120px,
-        linear-gradient(140deg, #2550C8 0%, var(--ocean) 45%, var(--midnight) 100%);
+        linear-gradient(140deg, #7C7371 0%, var(--ocean) 45%, var(--midnight) 100%);
     border: 1px solid rgba(255, 255, 255, 0.14);
     box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.25),
-        0 8px 18px -8px rgba(0, 32, 91, 0.6);
+        0 8px 18px -8px rgba(30, 27, 27, 0.6);
     transition: transform 0.35s var(--ease);
 }
 
@@ -413,7 +413,7 @@ button {
     height: 11px;
     border-radius: 50%;
     background: var(--sun);
-    box-shadow: 0 2px 6px rgba(242, 169, 0, 0.6);
+    box-shadow: 0 2px 6px rgba(167, 75, 92, 0.6);
 }
 
 .logo:hover .logo-mark {
@@ -765,7 +765,7 @@ button {
     height: 16px;
     border-radius: 50%;
     background: var(--sun);
-    box-shadow: 0 0 0 6px rgba(242, 169, 0, 0.2);
+    box-shadow: 0 0 0 6px rgba(167, 75, 92, 0.2);
 }
 
 /* cincin gradasi Sun → Sky */
@@ -788,7 +788,7 @@ button {
     overflow: hidden;
     border: 6px solid var(--photo-border);
     background-color: #2B2B2B;
-    box-shadow: 0 30px 60px -24px rgba(0, 32, 91, 0.55);
+    box-shadow: 0 30px 60px -24px rgba(30, 27, 27, 0.55);
     transition: border-color 0.4s;
 }
 
@@ -821,7 +821,7 @@ button {
     gap: 12px;
     border-radius: 16px;
     font-size: 0.88rem;
-    box-shadow: 0 20px 40px -18px rgba(0, 32, 91, 0.5);
+    box-shadow: 0 20px 40px -18px rgba(30, 27, 27, 0.5);
     animation: float 6s ease-in-out infinite;
 }
 
@@ -830,13 +830,13 @@ button {
     bottom: 6%;
     padding: 12px 18px 12px 12px;
     background: var(--white);
-    border: 1px solid rgba(0, 32, 91, 0.08);
+    border: 1px solid rgba(30, 27, 27, 0.08);
     color: var(--midnight);
 }
 
 .badge-business small {
     font-size: 0.78rem;
-    color: rgba(0, 32, 91, 0.7);
+    color: rgba(30, 27, 27, 0.7);
 }
 
 .badge-icon {
@@ -862,7 +862,7 @@ button {
     top: 10%;
     padding: 12px 18px 12px 12px;
     background: linear-gradient(135deg, var(--midnight), var(--ocean));
-    border: 1px solid rgba(242, 169, 0, 0.6);
+    border: 1px solid rgba(167, 75, 92, 0.6);
     color: var(--white);
     animation-delay: -3s;
 }
@@ -873,7 +873,7 @@ button {
 }
 
 .badge-blogger .badge-icon {
-    background: rgba(242, 169, 0, 0.18);
+    background: rgba(167, 75, 92, 0.18);
     color: var(--sun);
 }
 
@@ -1085,10 +1085,10 @@ button {
     padding: 18px 22px;
     border-radius: 20px;
     background:
-        radial-gradient(60% 120% at 100% 0%, rgba(242, 169, 0, 0.25), transparent 60%),
-        linear-gradient(120deg, var(--midnight) 0%, var(--ocean) 60%, #1F5FC0 100%);
+        radial-gradient(60% 120% at 100% 0%, rgba(167, 75, 92, 0.25), transparent 60%),
+        linear-gradient(120deg, var(--midnight) 0%, var(--ocean) 60%, #494342 100%);
     border: 1px solid rgba(255, 255, 255, 0.14);
-    box-shadow: 0 20px 40px -24px rgba(0, 32, 91, 0.6);
+    box-shadow: 0 20px 40px -24px rgba(30, 27, 27, 0.6);
     color: var(--white);
 }
 
@@ -1288,7 +1288,7 @@ button {
 }
 
 .interest-card.is-dark .interest-icon {
-    background: rgba(242, 169, 0, 0.16);
+    background: rgba(167, 75, 92, 0.16);
     color: var(--sun);
 }
 
@@ -1318,7 +1318,7 @@ button {
 }
 
 [data-theme="dark"] .skill-card.is-gradient {
-    border-color: rgba(242, 169, 0, 0.35);
+    border-color: rgba(167, 75, 92, 0.35);
 }
 
 [data-theme="dark"] .interest-card.is-sun {
@@ -1479,7 +1479,7 @@ button {
 
 .exp-item:hover .exp-card {
     transform: translateX(6px);
-    border-color: rgba(242, 169, 0, 0.55);
+    border-color: rgba(167, 75, 92, 0.55);
     box-shadow: var(--shadow-card);
 }
 
@@ -1688,8 +1688,8 @@ button {
 
 [data-theme="dark"] .mc {
     background:
-        radial-gradient(50% 60% at 0% 100%, rgba(74, 92, 255, 0.28), transparent 70%),
-        linear-gradient(170deg, #0D2266 0%, #071540 60%, #050D2B 100%);
+        radial-gradient(50% 60% at 0% 100%, rgba(169, 162, 160, 0.28), transparent 70%),
+        linear-gradient(170deg, #252322 0%, #171515 60%, #100E0E 100%);
 }
 
 /* sorot lampu panggung */
@@ -1700,7 +1700,7 @@ button {
     width: 900px;
     height: 900px;
     transform: translateX(-50%);
-    background: radial-gradient(closest-side, rgba(242, 169, 0, 0.22), transparent 70%);
+    background: radial-gradient(closest-side, rgba(167, 75, 92, 0.22), transparent 70%);
     pointer-events: none;
 }
 
@@ -1792,7 +1792,7 @@ button {
 
 .mc-card:hover {
     transform: translateY(-6px);
-    border-color: rgba(242, 169, 0, 0.6);
+    border-color: rgba(167, 75, 92, 0.6);
     background: rgba(255, 255, 255, 0.09);
 }
 
@@ -1801,9 +1801,9 @@ button {
     grid-row: span 2;
     justify-content: flex-end;
     padding: 32px;
-    border-color: rgba(242, 169, 0, 0.5);
+    border-color: rgba(167, 75, 92, 0.5);
     background:
-        radial-gradient(80% 60% at 50% 0%, rgba(242, 169, 0, 0.22), transparent 70%),
+        radial-gradient(80% 60% at 50% 0%, rgba(167, 75, 92, 0.22), transparent 70%),
         rgba(255, 255, 255, 0.05);
 }
 
@@ -1820,7 +1820,7 @@ button {
     width: 46px;
     height: 46px;
     border-radius: 50%;
-    background: rgba(242, 169, 0, 0.16);
+    background: rgba(167, 75, 92, 0.16);
     color: var(--sun);
 }
 
@@ -1887,7 +1887,7 @@ button {
 .mc-tags li {
     padding: 0.28rem 0.7rem;
     border-radius: 999px;
-    border: 1px solid rgba(242, 169, 0, 0.45);
+    border: 1px solid rgba(167, 75, 92, 0.45);
     font-size: 0.78rem;
     color: rgba(255, 255, 255, 0.88);
 }
@@ -1919,7 +1919,7 @@ button {
     grid-template-columns: 1fr 1.15fr;
     gap: 12px 48px;
     align-items: center;
-    border-color: rgba(242, 169, 0, 0.35);
+    border-color: rgba(167, 75, 92, 0.35);
 }
 
 .mc-wide-main,
@@ -1963,47 +1963,47 @@ button {
 ========================================================= */
 
 .folder--sun {
-    --f-back: linear-gradient(160deg, #FFD95C 0%, #F2A900 55%, #D68A00 100%);
-    --f-front: rgba(255, 240, 190, 0.8);
+    --f-back: linear-gradient(160deg, #C37987 0%, #A74B5C 55%, #944251 100%);
+    --f-front: rgba(228, 219, 217, 0.8);
     --f-blob1: rgba(255, 255, 255, 0.7);
-    --f-blob2: rgba(242, 169, 0, 0.55);
+    --f-blob2: rgba(167, 75, 92, 0.55);
     --f-text: var(--midnight);
-    --f-hero: linear-gradient(135deg, #FFDB66 0%, #F2A900 60%, #E39400 100%);
+    --f-hero: linear-gradient(135deg, #C37987 0%, #A74B5C 60%, #9D4656 100%);
     --f-hero-text: var(--midnight);
-    --f-glow: rgba(242, 169, 0, 0.5);
+    --f-glow: rgba(167, 75, 92, 0.5);
 }
 
 .folder--coral {
-    --f-back: linear-gradient(160deg, #FFA884 0%, #F26B3A 55%, #C94A1E 100%);
-    --f-front: rgba(255, 224, 210, 0.82);
+    --f-back: linear-gradient(160deg, #E9CED3 0%, #BE6E7C 55%, #9F4857 100%);
+    --f-front: rgba(237, 230, 228, 0.82);
     --f-blob1: rgba(255, 255, 255, 0.7);
-    --f-blob2: rgba(242, 107, 58, 0.45);
+    --f-blob2: rgba(190, 110, 124, 0.45);
     --f-text: var(--midnight);
-    --f-hero: linear-gradient(135deg, #FFA27A 0%, #F47A4B 55%, #E5602F 100%);
+    --f-hero: linear-gradient(135deg, #E9CED3 0%, #C37987 55%, #B65E6E 100%);
     --f-hero-text: var(--midnight);
-    --f-glow: rgba(242, 107, 58, 0.5);
+    --f-glow: rgba(190, 110, 124, 0.5);
 }
 
 .folder--ocean {
-    --f-back: linear-gradient(160deg, #4F7FEA 0%, var(--ocean) 55%, #001A52 100%);
-    --f-front: rgba(58, 92, 196, 0.8);
-    --f-blob1: rgba(157, 189, 255, 0.55);
-    --f-blob2: rgba(242, 169, 0, 0.3);
+    --f-back: linear-gradient(160deg, #A19A98 0%, var(--ocean) 55%, #1B1918 100%);
+    --f-front: rgba(133, 124, 121, 0.8);
+    --f-blob1: rgba(208, 205, 204, 0.55);
+    --f-blob2: rgba(167, 75, 92, 0.3);
     --f-text: var(--white);
-    --f-hero: linear-gradient(135deg, #2552C9 0%, var(--ocean) 55%, #001A52 100%);
+    --f-hero: linear-gradient(135deg, #7D7471 0%, var(--ocean) 55%, #1B1918 100%);
     --f-hero-text: var(--white);
-    --f-glow: rgba(0, 48, 135, 0.55);
+    --f-glow: rgba(44, 41, 40, 0.55);
 }
 
 .folder--periwinkle {
-    --f-back: linear-gradient(160deg, #AFC6FF 0%, #6E82F6 55%, #4150C8 100%);
-    --f-front: rgba(220, 228, 255, 0.82);
+    --f-back: linear-gradient(160deg, #D9D6D5 0%, #B6B0AE 55%, #8B817E 100%);
+    --f-front: rgba(238, 237, 237, 0.82);
     --f-blob1: rgba(255, 255, 255, 0.7);
-    --f-blob2: rgba(110, 130, 246, 0.45);
+    --f-blob2: rgba(182, 176, 174, 0.45);
     --f-text: var(--midnight);
-    --f-hero: linear-gradient(135deg, #6074F0 0%, #4A5BD8 55%, #3542B4 100%);
+    --f-hero: linear-gradient(135deg, #ACA6A4 0%, #968E8B 55%, #7A716F 100%);
     --f-hero-text: var(--white);
-    --f-glow: rgba(74, 92, 255, 0.5);
+    --f-glow: rgba(169, 162, 160, 0.5);
 }
 
 .folder-grid {
@@ -2107,7 +2107,7 @@ button {
     place-items: center;
     background:
         var(--grain) 0 0 / 120px 120px,
-        linear-gradient(150deg, #F4F7FC 0%, #DCE6F8 100%);
+        linear-gradient(150deg, #F8F8F8 0%, #EBE9E9 100%);
 }
 
 .folder-photo.is-empty img,
@@ -2121,7 +2121,7 @@ button {
     font-family: "Font Awesome 6 Free";
     font-weight: 400;
     font-size: 1.3rem;
-    color: rgba(0, 48, 135, 0.45);
+    color: rgba(44, 41, 40, 0.45);
 }
 
 /* bagian depan folder (kaca buram + tekstur) */
@@ -2146,7 +2146,7 @@ button {
     backdrop-filter: blur(14px) saturate(140%);
     box-shadow:
         inset 0 -1px 0 rgba(255, 255, 255, 0.25),
-        0 20px 36px -18px rgba(0, 16, 60, 0.55);
+        0 20px 36px -18px rgba(20, 18, 18, 0.55);
 }
 
 /* tab folder di kiri atas */
@@ -2225,7 +2225,7 @@ button {
 
 [data-theme="dark"] .achievements {
     background:
-        radial-gradient(40% 50% at 100% 0%, rgba(242, 169, 0, 0.14), transparent 70%),
+        radial-gradient(40% 50% at 100% 0%, rgba(167, 75, 92, 0.14), transparent 70%),
         var(--bg-sand);
 }
 
@@ -2254,7 +2254,7 @@ button {
 }
 
 [data-theme="light"] .award-card {
-    border-color: rgba(0, 32, 91, 0.08);
+    border-color: rgba(30, 27, 27, 0.08);
 }
 
 .award-card::before {
@@ -2281,7 +2281,7 @@ button {
     justify-content: flex-end;
     padding: 34px;
     background:
-        radial-gradient(70% 50% at 100% 0%, rgba(242, 169, 0, 0.3), transparent 70%),
+        radial-gradient(70% 50% at 100% 0%, rgba(167, 75, 92, 0.3), transparent 70%),
         linear-gradient(150deg, var(--ocean), var(--midnight));
     border-color: transparent;
     color: var(--white);
@@ -2312,7 +2312,7 @@ button {
 }
 
 [data-theme="dark"] .award-icon {
-    background: rgba(242, 169, 0, 0.16);
+    background: rgba(167, 75, 92, 0.16);
 }
 
 .award-card.is-featured .award-icon {
@@ -2335,7 +2335,7 @@ button {
 }
 
 .award-card.is-featured .award-level {
-    border-color: rgba(242, 169, 0, 0.6);
+    border-color: rgba(167, 75, 92, 0.6);
     color: var(--sun);
 }
 
@@ -2436,7 +2436,7 @@ button {
 /* kartu gradasi gelap (Design & Creative Tools) */
 .skill-card.is-gradient {
     background:
-        radial-gradient(70% 90% at 100% 0%, rgba(48, 127, 226, 0.55), transparent 65%),
+        radial-gradient(70% 90% at 100% 0%, rgba(143, 134, 131, 0.55), transparent 65%),
         linear-gradient(140deg, var(--ocean) 0%, var(--midnight) 100%);
     border-color: transparent;
 }
@@ -2568,9 +2568,9 @@ button {
     color: var(--white);
     overflow: hidden;
     background:
-        radial-gradient(40% 60% at 100% 100%, rgba(242, 169, 0, 0.2), transparent 70%),
-        radial-gradient(45% 60% at 0% 0%, rgba(48, 127, 226, 0.35), transparent 70%),
-        linear-gradient(135deg, var(--ocean) 0%, var(--midnight) 60%, #000D26 100%);
+        radial-gradient(40% 60% at 100% 100%, rgba(167, 75, 92, 0.2), transparent 70%),
+        radial-gradient(45% 60% at 0% 0%, rgba(143, 134, 131, 0.35), transparent 70%),
+        linear-gradient(135deg, var(--ocean) 0%, var(--midnight) 60%, #0C0B0B 100%);
 }
 
 .contact .eyebrow {
@@ -2687,7 +2687,7 @@ button {
 }
 
 .contact-card:hover small {
-    color: rgba(0, 32, 91, 0.72);
+    color: rgba(30, 27, 27, 0.72);
 }
 
 .contact-card:hover .contact-arrow {
@@ -3066,60 +3066,60 @@ button {
    --grain   : tekstur bintik halus (SVG noise, tanpa file gambar)
    --card-bg : gradasi kartu standar
    Warna tambahan di luar palet (masih senada):
-   Indigo #4A5CFF, Royal #2550C8, Periwinkle #9DBDFF, Deep Navy #050D2B
+   Indigo #A9A2A0, Royal #7C7371, Periwinkle #D0CDCC, Deep Navy #100E0E
 ========================================================= */
 
 :root,
 [data-theme="light"] {
     --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E");
-    --card-bg: linear-gradient(155deg, #FFFFFF 0%, #F5F8FF 50%, #E9F0FE 100%);
-    --card-border: rgba(0, 48, 135, 0.1);
+    --card-bg: linear-gradient(155deg, #FFFFFF 0%, #FAFAFA 50%, #F4F3F3 100%);
+    --card-border: rgba(44, 41, 40, 0.1);
     --card-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.95),
-        0 1px 2px rgba(0, 32, 91, 0.05),
-        0 10px 20px -10px rgba(0, 32, 91, 0.18),
-        0 26px 46px -26px rgba(0, 32, 91, 0.3);
+        0 1px 2px rgba(30, 27, 27, 0.05),
+        0 10px 20px -10px rgba(30, 27, 27, 0.18),
+        0 26px 46px -26px rgba(30, 27, 27, 0.3);
     --card-shadow-hover:
         inset 0 1px 0 rgba(255, 255, 255, 0.95),
-        0 2px 4px rgba(0, 32, 91, 0.06),
-        0 18px 30px -12px rgba(0, 32, 91, 0.24),
-        0 40px 64px -28px rgba(0, 32, 91, 0.4);
+        0 2px 4px rgba(30, 27, 27, 0.06),
+        0 18px 30px -12px rgba(30, 27, 27, 0.24),
+        0 40px 64px -28px rgba(30, 27, 27, 0.4);
     --deep-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.22),
-        0 2px 4px rgba(0, 32, 91, 0.12),
-        0 20px 38px -14px rgba(0, 32, 91, 0.42),
-        0 44px 70px -32px rgba(0, 32, 91, 0.5);
+        0 2px 4px rgba(30, 27, 27, 0.12),
+        0 20px 38px -14px rgba(30, 27, 27, 0.42),
+        0 44px 70px -32px rgba(30, 27, 27, 0.5);
     --accent-2: var(--ocean);
-    --stat-gradient: linear-gradient(145deg, #FFFFFF 0%, #EAF2FF 100%);
-    --award-gradient: linear-gradient(155deg, #FFFFFF 0%, #FFFAEB 55%, #FFF0C2 100%);
-    --soft-gradient: linear-gradient(120deg, #FFFFFF 0%, #F2F6FF 45%, #FFF1BD 100%);
+    --stat-gradient: linear-gradient(145deg, #FFFFFF 0%, #F5F4F4 100%);
+    --award-gradient: linear-gradient(155deg, #FFFFFF 0%, #F7F4F3 55%, #E6DDDB 100%);
+    --soft-gradient: linear-gradient(120deg, #FFFFFF 0%, #F9F8F8 45%, #E4DAD8 100%);
 }
 
 [data-theme="dark"] {
     --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.11'/%3E%3C/svg%3E");
-    --card-bg: linear-gradient(155deg, #22429E 0%, #152E75 45%, #0C1D53 100%);
-    --card-border: rgba(157, 189, 255, 0.22);
+    --card-bg: linear-gradient(155deg, #3E3A39 0%, #2D2A29 45%, #1F1D1C 100%);
+    --card-border: rgba(208, 205, 204, 0.22);
     --card-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.14),
         inset 0 -1px 0 rgba(0, 0, 0, 0.3),
         0 2px 4px rgba(0, 0, 0, 0.3),
         0 18px 34px -14px rgba(0, 0, 0, 0.7),
-        0 0 44px -22px rgba(74, 92, 255, 0.45);
+        0 0 44px -22px rgba(169, 162, 160, 0.45);
     --card-shadow-hover:
         inset 0 1px 0 rgba(255, 255, 255, 0.18),
         inset 0 -1px 0 rgba(0, 0, 0, 0.3),
         0 4px 8px rgba(0, 0, 0, 0.3),
         0 28px 50px -16px rgba(0, 0, 0, 0.8),
-        0 0 60px -20px rgba(74, 92, 255, 0.6);
+        0 0 60px -20px rgba(169, 162, 160, 0.6);
     --deep-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.18),
         0 4px 8px rgba(0, 0, 0, 0.35),
         0 26px 50px -16px rgba(0, 0, 0, 0.8),
-        0 0 70px -26px rgba(74, 92, 255, 0.55);
-    --accent-2: #9DBDFF;
-    --stat-gradient: linear-gradient(145deg, #2C55C4 0%, #183482 55%, #10245F 100%);
-    --award-gradient: linear-gradient(155deg, #26449E 0%, #172F76 50%, #0E1F56 100%);
-    --soft-gradient: linear-gradient(120deg, #22429E 0%, #172F76 50%, #2E3168 100%);
+        0 0 70px -26px rgba(169, 162, 160, 0.55);
+    --accent-2: #D0CDCC;
+    --stat-gradient: linear-gradient(145deg, #7E7572 0%, #322E2D 55%, #242221 100%);
+    --award-gradient: linear-gradient(155deg, #403B3A 0%, #2E2B2A 50%, #211E1D 100%);
+    --soft-gradient: linear-gradient(120deg, #3E3A39 0%, #2E2B2A 50%, #312D2C 100%);
     --surface-soft: rgba(255, 255, 255, 0.07);
 }
 
@@ -3166,9 +3166,9 @@ button {
 .interest-card.is-dark {
     background:
         var(--grain) 0 0 / 180px 180px,
-        radial-gradient(80% 90% at 0% 0%, rgba(74, 92, 255, 0.5), transparent 60%),
-        linear-gradient(140deg, #2148B8 0%, var(--ocean) 45%, #071850 100%);
-    border-color: rgba(157, 189, 255, 0.25);
+        radial-gradient(80% 90% at 0% 0%, rgba(169, 162, 160, 0.5), transparent 60%),
+        linear-gradient(140deg, #474240 0%, var(--ocean) 45%, #1C1A1A 100%);
+    border-color: rgba(208, 205, 204, 0.25);
     box-shadow: var(--deep-shadow);
 }
 
@@ -3176,7 +3176,7 @@ button {
     background:
         var(--grain) 0 0 / 180px 180px,
         radial-gradient(70% 70% at 100% 0%, rgba(255, 255, 255, 0.28), transparent 60%),
-        linear-gradient(145deg, #5AA2F5 0%, var(--sky) 40%, var(--ocean) 100%);
+        linear-gradient(145deg, #ACA5A3 0%, var(--sky) 40%, var(--ocean) 100%);
     box-shadow: var(--deep-shadow);
 }
 
@@ -3185,36 +3185,36 @@ button {
     background:
         var(--grain) 0 0 / 180px 180px,
         radial-gradient(60% 80% at 0% 0%, rgba(255, 255, 255, 0.7), transparent 60%),
-        linear-gradient(120deg, #FFF6CF 0%, var(--sand) 45%, var(--sun) 85%, #E39400 100%);
+        linear-gradient(120deg, #EBE4E3 0%, var(--sand) 45%, var(--sun) 85%, #9D4656 100%);
     box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.6),
-        0 2px 4px rgba(150, 95, 0, 0.12),
-        0 22px 40px -16px rgba(242, 169, 0, 0.55);
+        0 2px 4px rgba(88, 66, 62, 0.12),
+        0 22px 40px -16px rgba(167, 75, 92, 0.55);
 }
 
 .skill-card.is-gradient {
     background:
         var(--grain) 0 0 / 180px 180px,
-        radial-gradient(70% 90% at 100% 0%, rgba(74, 92, 255, 0.55), transparent 65%),
-        radial-gradient(50% 60% at 0% 100%, rgba(48, 127, 226, 0.4), transparent 70%),
-        linear-gradient(140deg, #1D44B0 0%, var(--ocean) 45%, #061646 100%);
+        radial-gradient(70% 90% at 100% 0%, rgba(169, 162, 160, 0.55), transparent 65%),
+        radial-gradient(50% 60% at 0% 100%, rgba(143, 134, 131, 0.4), transparent 70%),
+        linear-gradient(140deg, #433E3C 0%, var(--ocean) 45%, #191716 100%);
     box-shadow: var(--deep-shadow);
 }
 
 .award-card.is-featured {
     background:
         var(--grain) 0 0 / 180px 180px,
-        radial-gradient(70% 50% at 100% 0%, rgba(242, 169, 0, 0.38), transparent 70%),
-        radial-gradient(60% 60% at 0% 100%, rgba(74, 92, 255, 0.4), transparent 70%),
-        linear-gradient(150deg, #1E44B0 0%, var(--ocean) 45%, #061646 100%);
+        radial-gradient(70% 50% at 100% 0%, rgba(167, 75, 92, 0.38), transparent 70%),
+        radial-gradient(60% 60% at 0% 100%, rgba(169, 162, 160, 0.4), transparent 70%),
+        linear-gradient(150deg, #433E3D 0%, var(--ocean) 45%, #191716 100%);
     box-shadow: var(--deep-shadow);
 }
 
 .edu-box {
     background:
         var(--grain) 0 0 / 160px 160px,
-        radial-gradient(60% 120% at 100% 0%, rgba(242, 169, 0, 0.3), transparent 60%),
-        linear-gradient(120deg, #061646 0%, var(--ocean) 55%, #2A63D0 100%);
+        radial-gradient(60% 120% at 100% 0%, rgba(167, 75, 92, 0.3), transparent 60%),
+        linear-gradient(120deg, #191716 0%, var(--ocean) 55%, #837A77 100%);
     box-shadow: var(--deep-shadow);
 }
 
@@ -3232,12 +3232,12 @@ button {
 .mc-card.is-featured {
     background:
         var(--grain) 0 0 / 180px 180px,
-        radial-gradient(80% 60% at 50% 0%, rgba(242, 169, 0, 0.3), transparent 70%),
-        linear-gradient(160deg, rgba(74, 92, 255, 0.28) 0%, rgba(255, 255, 255, 0.04) 100%);
+        radial-gradient(80% 60% at 50% 0%, rgba(167, 75, 92, 0.3), transparent 70%),
+        linear-gradient(160deg, rgba(169, 162, 160, 0.28) 0%, rgba(255, 255, 255, 0.04) 100%);
     box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.18),
         0 24px 48px -18px rgba(0, 0, 0, 0.7),
-        0 0 60px -28px rgba(242, 169, 0, 0.6);
+        0 0 60px -28px rgba(167, 75, 92, 0.6);
 }
 
 .contact-card {
@@ -3259,65 +3259,65 @@ button {
 .btn-primary {
     box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.45),
-        inset 0 -2px 0 rgba(160, 100, 0, 0.25),
-        0 10px 22px -10px rgba(242, 169, 0, 0.8);
+        inset 0 -2px 0 rgba(110, 50, 61, 0.25),
+        0 10px 22px -10px rgba(167, 75, 92, 0.8);
 }
 
 .hero-badge {
     box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.3),
-        0 4px 8px rgba(0, 32, 91, 0.12),
-        0 22px 40px -16px rgba(0, 32, 91, 0.55);
+        0 4px 8px rgba(30, 27, 27, 0.12),
+        0 22px 40px -16px rgba(30, 27, 27, 0.55);
 }
 
 .filter-btn.is-active,
 .nav-link.active {
     box-shadow:
         inset 0 1px 0 rgba(255, 255, 255, 0.4),
-        0 6px 14px -6px rgba(242, 169, 0, 0.7);
+        0 6px 14px -6px rgba(167, 75, 92, 0.7);
 }
 
 .exp-marker {
-    box-shadow: 0 6px 14px -6px rgba(0, 32, 91, 0.45);
+    box-shadow: 0 6px 14px -6px rgba(30, 27, 27, 0.45);
 }
 
 
 /* ---------- Cahaya latar section di mode gelap ---------- */
 [data-theme="dark"] .about {
     background:
-        radial-gradient(45% 55% at 0% 0%, rgba(74, 92, 255, 0.18), transparent 70%),
+        radial-gradient(45% 55% at 0% 0%, rgba(169, 162, 160, 0.18), transparent 70%),
         var(--bg);
 }
 
 [data-theme="dark"] .interests {
     background:
-        radial-gradient(40% 60% at 100% 10%, rgba(48, 127, 226, 0.2), transparent 70%),
+        radial-gradient(40% 60% at 100% 10%, rgba(143, 134, 131, 0.2), transparent 70%),
         var(--bg-alt);
 }
 
 [data-theme="dark"] .experience {
     background:
-        radial-gradient(40% 40% at 0% 20%, rgba(74, 92, 255, 0.16), transparent 70%),
-        radial-gradient(35% 35% at 100% 85%, rgba(242, 169, 0, 0.07), transparent 70%),
+        radial-gradient(40% 40% at 0% 20%, rgba(169, 162, 160, 0.16), transparent 70%),
+        radial-gradient(35% 35% at 100% 85%, rgba(167, 75, 92, 0.07), transparent 70%),
         var(--bg);
 }
 
 [data-theme="dark"] .projects {
     background:
-        radial-gradient(40% 40% at 100% 30%, rgba(48, 127, 226, 0.14), transparent 70%),
+        radial-gradient(40% 40% at 100% 30%, rgba(143, 134, 131, 0.14), transparent 70%),
         var(--bg);
 }
 
 [data-theme="dark"] .achievements {
     background:
-        radial-gradient(40% 50% at 100% 0%, rgba(242, 169, 0, 0.12), transparent 70%),
-        radial-gradient(40% 50% at 0% 100%, rgba(74, 92, 255, 0.16), transparent 70%),
+        radial-gradient(40% 50% at 100% 0%, rgba(167, 75, 92, 0.12), transparent 70%),
+        radial-gradient(40% 50% at 0% 100%, rgba(169, 162, 160, 0.16), transparent 70%),
         var(--bg-alt);
 }
 
 [data-theme="dark"] .skills {
     background:
-        radial-gradient(45% 50% at 0% 100%, rgba(74, 92, 255, 0.16), transparent 70%),
+        radial-gradient(45% 50% at 0% 100%, rgba(169, 162, 160, 0.16), transparent 70%),
         var(--bg);
 }
 
@@ -3325,8 +3325,8 @@ button {
 [data-theme="light"] .interests,
 [data-theme="light"] .skills {
     background:
-        radial-gradient(40% 50% at 100% 0%, rgba(255, 226, 100, 0.22), transparent 70%),
-        radial-gradient(40% 50% at 0% 100%, rgba(48, 127, 226, 0.08), transparent 70%),
+        radial-gradient(40% 50% at 100% 0%, rgba(195, 121, 135, 0.22), transparent 70%),
+        radial-gradient(40% 50% at 0% 100%, rgba(143, 134, 131, 0.08), transparent 70%),
         var(--bg-alt);
 }
 
@@ -3379,7 +3379,7 @@ button {
     background:
         var(--grain) 0 0 / 180px 180px,
         radial-gradient(50% 70% at 100% 0%, rgba(255, 255, 255, 0.28), transparent 65%),
-        radial-gradient(40% 60% at 0% 100%, rgba(0, 16, 60, 0.25), transparent 70%),
+        radial-gradient(40% 60% at 0% 100%, rgba(20, 18, 18, 0.25), transparent 70%),
         var(--f-hero);
 }
 
@@ -3490,7 +3490,7 @@ button {
     border: 5px solid var(--white);
     border-radius: 14px;
     background: var(--white);
-    box-shadow: 0 24px 44px -18px rgba(0, 16, 60, 0.6);
+    box-shadow: 0 24px 44px -18px rgba(20, 18, 18, 0.6);
 }
 
 .pj-stack-photo img {
@@ -3679,7 +3679,7 @@ button {
 }
 
 .lightbox::backdrop {
-    background: rgba(3, 8, 30, 0.9);
+    background: rgba(11, 10, 10, 0.9);
     -webkit-backdrop-filter: blur(6px);
     backdrop-filter: blur(6px);
 }

@@ -1,0 +1,3 @@
+Lagu    : Gymnopédie No. 1 (1888), Erik Satie. Komposisi domain publik.
+Notasi  : Mutopia Project, diketik oleh Evin Robertson, lisensi CC0 1.0.
+Piano   : sampel @audio-samples/piano, lisensi MIT.

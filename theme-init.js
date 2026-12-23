@@ -30,6 +30,21 @@
     root.setAttribute("data-theme", theme);
     root.setAttribute("lang", lang);
 
+    // Layar pembuka piano: dilewati jika membuka tautan langsung ke satu bagian
+    // atau baru kembali dari halaman galeri proyek
+    var skipIntro = Boolean(location.hash);
+    try {
+        if (sessionStorage.getItem("skipIntro")) {
+            skipIntro = true;
+            sessionStorage.removeItem("skipIntro");
+        }
+    } catch (error) {
+        // sessionStorage tidak tersedia: pakai bawaan
+    }
+    if (!skipIntro) {
+        root.classList.add("intro-on");
+    }
+
     // Jika bahasa Inggris, sembunyikan sebentar sampai teks selesai diganti
     if (lang === "en") {
         root.classList.add("i18n-pending");

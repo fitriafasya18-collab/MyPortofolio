@@ -73,7 +73,7 @@ function updateThemeUI() {
     themeToggle.setAttribute("aria-checked", isDark ? "true" : "false");
     themeToggle.setAttribute("aria-label", ui("darkModeLabel"));
     themeToggle.setAttribute("title", isDark ? ui("toLight") : ui("toDark"));
-    themeColorMeta.setAttribute("content", isDark ? "#050D2B" : "#FFFFFF");
+    themeColorMeta.setAttribute("content", isDark ? "#1F1D1D" : "#FBFAF9");
 }
 
 themeToggle.addEventListener("click", function () {
@@ -107,11 +107,16 @@ function renderStaticText() {
    2. MEMBUAT ISI HALAMAN
 ========================================================= */
 
+// supaya tanda kutip di keterangan foto tidak merusak halaman
+function escapeText(value) {
+    return String(value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
 function photoStackHTML(photos) {
     let html = "";
 
     for (let i = 0; i < 3; i++) {
-        const src = photos[i];
+        const src = photos[i] && photos[i].file;
         html += '<span class="pj-stack-photo sp-' + (i + 1) + (src ? "" : " is-empty") + '">' +
             (src ? '<img src="' + src + '" alt="" loading="lazy">' : "") +
             "</span>";
@@ -158,16 +163,27 @@ function renderPage() {
             "</div>";
     }
 
-    // galeri foto
-    const galleryHTML = project.photos.map(function (src, index) {
-        return '<button type="button" class="pj-photo" data-index="' + index + '" data-file="' + src + '" data-empty-label="' + ui("emptyPhoto") + '">' +
-            '<img src="' + src + '" alt="' + data.title + " — " + ui("photoWord") + " " + (index + 1) + '" loading="lazy">' +
-            "</button>";
+    // galeri dokumentasi: foto + keterangan dari projects-data.js
+    const galleryHTML = project.photos.map(function (photo, index) {
+        const number = index + 1;
+        const caption = photo[lang] || photo.id || "";
+
+        return '<figure class="pj-doc">' +
+            '<button type="button" class="pj-photo" data-index="' + index + '" data-file="' + photo.file + '" data-caption="' + escapeText(caption) + '" data-empty-label="' + ui("emptyPhoto") + '">' +
+                '<img src="' + photo.file + '" alt="' + escapeText(caption || data.title + ", " + ui("photoWord") + " " + number) + '" loading="lazy">' +
+            "</button>" +
+            '<figcaption class="' + (caption ? "" : "is-blank") + '">' +
+                '<span class="pj-doc-number">' + number + "</span>" +
+                "<span>" + (caption ? escapeText(caption) : ui("captionWord") + " " + number + " (" + ui("captionHint") + ")") + "</span>" +
+            "</figcaption>" +
+        "</figure>";
     }).join("");
 
     pageRoot.innerHTML =
         // --- Hero berwarna sesuai folder ---
         '<section class="pj-hero folder--' + project.color + '">' +
+            '<div class="pj-map">' +
+            '<span class="map-sheet sheet-1"></span><span class="map-sheet sheet-2"></span><span class="map-tab"></span>' +
             '<div class="container pj-hero-grid">' +
                 '<div class="pj-hero-text">' +
                     '<p class="pj-crumb"><a href="index.html#projects">' + ui("projectsCrumb") + "</a> / " + data.title + "</p>" +
@@ -185,7 +201,9 @@ function renderPage() {
                         contributionHTML +
                     "</dl>" +
                 "</div>" +
-                '<div class="pj-stack" aria-hidden="true">' + photoStackHTML(project.photos) + "</div>" +
+                '<div class="pj-page" aria-hidden="true"><div class="pj-stack">' + photoStackHTML(project.photos) + "</div></div>" +
+            "</div>" +
+            '<span class="map-clip" aria-hidden="true"></span><span class="map-binder" aria-hidden="true"></span>' +
             "</div>" +
         "</section>" +
 
@@ -194,7 +212,7 @@ function renderPage() {
             '<div class="container">' +
                 '<div class="pj-gallery-head">' +
                     '<h2 class="section-title">' + ui("gallery") + "</h2>" +
-                    '<p class="section-intro">' + project.photos.length + " " + ui("photos") + " · " + ui("galleryHint") + "</p>" +
+                    '<p class="section-intro">' + ui("galleryHint") + "</p>" +
                 "</div>" +
                 '<div class="pj-grid">' + galleryHTML + "</div>" +
             "</div>" +
@@ -272,7 +290,8 @@ function showPhoto(position) {
     const image = availablePhotos[currentPhoto].querySelector("img");
     lightboxImage.src = image.src;
     lightboxImage.alt = image.alt;
-    lightboxCaption.textContent = twoDigits(currentPhoto + 1) + " / " + twoDigits(availablePhotos.length);
+    const caption = availablePhotos[currentPhoto].dataset.caption;
+    lightboxCaption.textContent = (currentPhoto + 1) + " / " + availablePhotos.length + (caption ? "  " + caption : "");
 }
 
 function openLightbox(button) {

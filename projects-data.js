@@ -1,14 +1,19 @@
 /* =========================================================
    DATA PROYEK
-   Dipakai oleh halaman utama (folder) dan halaman galeri.
+   Dipakai oleh halaman utama (map proyek) dan halaman galeri.
 
-   CARA MENAMBAH / MENGGANTI FOTO:
+   FOTO DOKUMENTASI (4 foto per proyek):
    1. Simpan foto di folder assets/projects/<nama-folder>/
-   2. Tulis path-nya di daftar "photos" proyek yang sesuai.
-      Foto pertama sampai ketiga tampil di folder halaman utama.
-   3. Jumlah foto di folder akan menyesuaikan otomatis.
+      dengan nama foto-1.jpg sampai foto-4.jpg.
+   2. Tulis keterangannya di daftar "photos":
+        id = keterangan bahasa Indonesia
+        en = keterangan bahasa Inggris (kosong = memakai yang Indonesia)
+      Contoh:
+        { file: "assets/projects/tabaico/foto-1.jpg", id: "Booth pertama di bazar kampus", en: "First booth at a campus bazaar" }
+   3. Mau menambah foto? Salin satu baris, lalu ganti isinya.
 
-   Warna folder: "sun", "coral", "ocean", atau "periwinkle".
+   Warna map: "sun" (biru laut), "coral" (marun),
+              "ocean" (hitam asap), "periwinkle" (pasir).
 ========================================================= */
 
 /* Urutan proyek di halaman utama */
@@ -21,9 +26,10 @@ const projectsData = {
         number: "01",
         color: "sun",
         photos: [
-            "assets/projects/tabaico/foto-1.jpg",
-            "assets/projects/tabaico/foto-2.jpg",
-            "assets/projects/tabaico/foto-3.jpg"
+            { file: "assets/projects/tabaico/foto-1.jpg", id: "", en: "" },
+            { file: "assets/projects/tabaico/foto-2.jpg", id: "", en: "" },
+            { file: "assets/projects/tabaico/foto-3.jpg", id: "", en: "" },
+            { file: "assets/projects/tabaico/foto-4.jpg", id: "", en: "" }
         ],
         id: {
             category: "Bisnis Saya",
@@ -46,9 +52,10 @@ const projectsData = {
         number: "02",
         color: "coral",
         photos: [
-            "assets/projects/culinary-semarang/foto-1.jpg",
-            "assets/projects/culinary-semarang/foto-2.jpg",
-            "assets/projects/culinary-semarang/foto-3.jpg"
+            { file: "assets/projects/culinary-semarang/foto-1.jpg", id: "", en: "" },
+            { file: "assets/projects/culinary-semarang/foto-2.jpg", id: "", en: "" },
+            { file: "assets/projects/culinary-semarang/foto-3.jpg", id: "", en: "" },
+            { file: "assets/projects/culinary-semarang/foto-4.jpg", id: "", en: "" }
         ],
         id: {
             category: "Food Blogger",
@@ -71,9 +78,10 @@ const projectsData = {
         number: "03",
         color: "ocean",
         photos: [
-            "assets/projects/organisasi/foto-1.jpg",
-            "assets/projects/organisasi/foto-2.jpg",
-            "assets/projects/organisasi/foto-3.jpg"
+            { file: "assets/projects/organisasi/foto-1.jpg", id: "", en: "" },
+            { file: "assets/projects/organisasi/foto-2.jpg", id: "", en: "" },
+            { file: "assets/projects/organisasi/foto-3.jpg", id: "", en: "" },
+            { file: "assets/projects/organisasi/foto-4.jpg", id: "", en: "" }
         ],
         id: {
             category: "Proyek Organisasi",
@@ -96,9 +104,10 @@ const projectsData = {
         number: "04",
         color: "periwinkle",
         photos: [
-            "assets/projects/akademik/foto-1.jpg",
-            "assets/projects/akademik/foto-2.jpg",
-            "assets/projects/akademik/foto-3.jpg"
+            { file: "assets/projects/akademik/foto-1.jpg", id: "", en: "" },
+            { file: "assets/projects/akademik/foto-2.jpg", id: "", en: "" },
+            { file: "assets/projects/akademik/foto-3.jpg", id: "", en: "" },
+            { file: "assets/projects/akademik/foto-4.jpg", id: "", en: "" }
         ],
         id: {
             category: "Akademik",

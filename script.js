@@ -7,7 +7,7 @@
    5. Navigasi aktif sesuai posisi scroll
    6. Animasi muncul saat scroll (reveal)
    7. Filter & kartu detail Learning by Doing
-   8. Folder proyek (membuka halaman galeri)
+   8. Buku partitur proyek (membuka halaman galeri)
    9. Tahun otomatis di footer
 ========================================================= */
 
@@ -130,7 +130,7 @@ function updateThemeUI() {
     }
 
     if (themeColorMeta) {
-        themeColorMeta.setAttribute("content", isDark ? "#050D2B" : "#FFFFFF");
+        themeColorMeta.setAttribute("content", isDark ? "#1F1D1D" : "#FBFAF9");
     }
 }
 
@@ -303,32 +303,49 @@ if ("IntersectionObserver" in window) {
 
 
 /* =========================================================
-   7. LEARNING BY DOING: FILTER & KARTU DETAIL
+   7. LEARNING BY DOING: PEMBATAS MAP & KARTU DETAIL
 ========================================================= */
 
-// --- Filter kategori ---
-const filterButtons = document.querySelectorAll(".filter-btn");
-const experienceItems = document.querySelectorAll(".exp-item");
+// --- Pembatas map: satu kategori terbuka, yang lain menutup ---
+const dividerHeads = document.querySelectorAll(".divider-head");
+const DIVIDER_MS = 750;
+let glide = 0;
 
-filterButtons.forEach(function (button) {
-    button.addEventListener("click", function () {
-        const filter = button.dataset.filter;
+function setDivider(head, open) {
+    head.setAttribute("aria-expanded", open ? "true" : "false");
+    head.parentElement.classList.toggle("is-open", open);
+    document.getElementById(head.getAttribute("aria-controls")).inert = !open;
+}
 
-        filterButtons.forEach(function (other) {
-            const isActive = other === button;
-            other.classList.toggle("is-active", isActive);
-            other.setAttribute("aria-pressed", isActive ? "true" : "false");
-        });
+// selama animasi, layar ikut bergeser halus supaya map yang dipilih tidak meloncat
+function glideTo(head) {
+    const from = head.getBoundingClientRect().top;
+    const goal = Math.min(from, 170);
+    const started = performance.now();
+    const turn = ++glide;
 
-        experienceItems.forEach(function (item) {
-            const show = filter === "all" || item.dataset.category === filter;
-            item.classList.toggle("is-hidden", !show);
+    function stop() { if (glide === turn) glide++; }
+    window.addEventListener("wheel", stop, { once: true, passive: true });
+    window.addEventListener("touchmove", stop, { once: true, passive: true });
 
-            // pastikan kartu yang baru tampil tidak tersembunyi oleh animasi reveal
-            if (show) {
-                item.classList.add("is-visible");
-            }
-        });
+    function step(now) {
+        if (glide !== turn) return;
+        const t = Math.min(1, Math.max(0, now - started) / (DIVIDER_MS + 60));
+        const ease = 1 - Math.pow(1 - t, 3);
+        const wanted = from + (goal - from) * ease;
+        window.scrollBy({ top: head.getBoundingClientRect().top - wanted, behavior: "instant" });
+        if (t < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+}
+
+dividerHeads.forEach(function (head) {
+    head.addEventListener("click", function () {
+        const open = head.getAttribute("aria-expanded") !== "true";
+
+        dividerHeads.forEach(function (other) { setDivider(other, other === head && open); });
+        if (open) glideTo(head);
+        else glide++;
     });
 });
 
@@ -354,35 +371,85 @@ expandButtons.forEach(function (button) {
 
 
 /* =========================================================
-   8. FOLDER PROYEK
-   Dibuat dari projects-data.js. Klik folder membuka project.html.
+   8. BUKU PARTITUR PROYEK
+   Dibuat dari projects-data.js. Klik buku membuka project.html.
 ========================================================= */
 
 const folderGrid = document.getElementById("folder-grid");
 
-function folderHTML(id) {
-    const project = projectsData[id];
-    const data = project[currentLang()];
-    let photos = "";
+// hiasan sampul: garis paranada yang mengalun, bentuknya beda tiap map
+function coverArt(index) {
+    const wave = [[16, 1.0, 0.2], [22, 0.7, 2.4], [12, 1.5, 1.1], [20, 0.9, 4.0]][index % 4];
+    const y = function (x, line) {
+        return 62 + line * 9 + Math.sin(x / 240 * Math.PI * 2 * wave[1] + wave[2]) * wave[0];
+    };
+    let art = "";
 
-    // tiga foto pertama yang mengintip dari folder
-    for (let i = 0; i < 3; i++) {
-        const src = project.photos[i];
-        photos += '<span class="folder-photo fp-' + (i + 1) + (src ? "" : " is-empty") + '">' +
-            (src ? '<img src="' + src + '" alt="" loading="lazy">' : "") +
-            "</span>";
+    for (let line = 0; line < 5; line++) {
+        let path = "";
+        for (let x = 0; x <= 240; x += 8) path += (x ? "L" : "M") + x + " " + y(x, line).toFixed(1);
+        art += '<path d="' + path + '"/>';
     }
 
-    return '<a class="folder folder--' + project.color + '" href="project.html?p=' + id + '" aria-label="' + ui("openGallery") + ": " + data.title + '">' +
-        '<span class="folder-back" aria-hidden="true"></span>' +
-        '<span class="folder-photos" aria-hidden="true">' + photos + "</span>" +
-        '<span class="folder-front">' +
-            '<span class="folder-meta">' + project.number + " · " + project.photos.length + " " + ui("photos") + "</span>" +
-            '<span class="folder-title">' + data.title + "</span>" +
-            '<span class="folder-cat">' + data.category + "</span>" +
-            '<i class="fa-solid fa-arrow-right folder-arrow" aria-hidden="true"></i>' +
+    [[42, 3], [78, 1.5], [112, 2.5], [150, 0.5], [186, 2]].forEach(function (note, i) {
+        const line = (note[1] + index * 1.5 + (i % 2) * index * 0.5) % 4.5;
+        const top = y(note[0], line);
+        art += '<g class="cover-note"><ellipse cx="' + note[0] + '" cy="' + top.toFixed(1) + '" rx="6.4" ry="4.7" transform="rotate(-20 ' + note[0] + " " + top.toFixed(1) + ')"/>' +
+            '<path d="M' + (note[0] + 5.8) + " " + (top - 1.5).toFixed(1) + "v-30" + '"/></g>';
+    });
+
+    return '<svg class="cover-art" viewBox="0 0 240 150" preserveAspectRatio="none">' + art + "</svg>";
+}
+
+function folderHTML(id, index) {
+    const project = projectsData[id];
+    const data = project[currentLang()];
+    const photo = project.photos[0] && project.photos[0].file;
+
+    return '<div class="book-slot"><a class="book folder--' + project.color + '" href="project.html?p=' + id + '" aria-label="' + ui("openGallery") + ": " + data.title + '">' +
+        // kertas dan pembatas yang menyembul dari map
+        '<span class="map-sheet sheet-1"></span><span class="map-sheet sheet-2"></span>' +
+        '<span class="map-tab"></span><span class="map-sheet sheet-3"></span>' +
+        '<span class="map-back"></span>' +
+        '<span class="book-page" aria-hidden="true">' +
+            (photo ? '<span class="folder-photo"><img src="' + photo + '" alt="" loading="lazy"></span>' : "") +
         "</span>" +
-    "</a>";
+        // sampul plastik buram
+        '<span class="book-cover">' +
+            '<span class="book-front">' +
+                '<span class="map-text">' +
+                    '<span class="book-title">' + data.title + "</span>" +
+                    '<span class="book-cat">' + data.category + "</span>" +
+                    '<span class="book-role">' + data.role + "</span>" +
+                "</span>" +
+                '<span class="map-foot">' +
+                    '<span class="book-number">No. ' + Number(project.number) + "</span>" +
+                    coverArt(index) +
+                "</span>" +
+            "</span>" +
+            '<span class="book-inside" aria-hidden="true"></span>' +
+            '<span class="map-clip" aria-hidden="true"></span>' +
+        "</span>" +
+        '<span class="map-binder" aria-hidden="true"></span>' +
+    "</a></div>";
+}
+
+// sampul terbuka dulu, baru pindah ke halaman galeri
+if (folderGrid) {
+    folderGrid.addEventListener("click", function (event) {
+        const book = event.target.closest(".book");
+        const plainClick = event.button === 0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
+        if (!book || !plainClick || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        event.preventDefault();
+        book.classList.add("is-opening");
+        window.setTimeout(function () { window.location.href = book.href; }, 720);
+    });
+
+    // kembali lewat tombol Back: bukunya tertutup lagi
+    window.addEventListener("pageshow", function () {
+        folderGrid.querySelectorAll(".is-opening").forEach(function (book) { book.classList.remove("is-opening"); });
+    });
 }
 
 function renderFolders() {

@@ -19,18 +19,47 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Rosarivo:ital@0;1&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="piano.css">
 </head>
 
 
 <body>
 
     <a href="#about" class="skip-link" data-i18n="ui.skip">Langsung ke konten</a>
+
+
+    <!-- =====================================================
+         LAYAR PEMBUKA: piano yang bisa dimainkan
+         Tekan tuts mana saja untuk masuk. Diatur oleh piano.js.
+    ====================================================== -->
+    <div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-name">
+        <div class="intro-top">
+            <p class="intro-name" id="intro-name">Mazaya <em>Rully Fitriafasya</em></p>
+
+            <!-- Nada yang ditekan pengunjung tertulis di sini -->
+            <svg class="intro-staff" id="intro-staff" viewBox="0 0 600 120" aria-hidden="true">
+                <path class="staff-lines" d="M0 36H600M0 48H600M0 60H600M0 72H600M0 84H600"/>
+                <path class="staff-clef" transform="translate(14 72.00) scale(0.04800 -0.04800)" d="M376 262c4 0 9 1 13 1c155 0 256 -128 256 -261c0 -76 -33 -154 -107 -210c-22 -17 -47 -28 -73 -36c3 -35 5 -70 5 -105c0 -19 -1 -39 -2 -58c-7 -120 -90 -228 -208 -228c-108 0 -195 88 -195 197c0 58 53 103 112 103c54 0 95 -47 95 -103c0 -52 -43 -95 -95 -95
+c-11 0 -21 2 -31 6c26 -39 68 -65 117 -65c96 0 157 92 163 191c1 18 2 37 2 55c0 31 -1 61 -4 92c-29 -5 -58 -8 -89 -8c-188 0 -333 172 -333 374c0 177 131 306 248 441c-19 62 -37 126 -45 191c-6 52 -7 103 -7 155c0 115 55 224 149 292c3 2 7 3 10 3c4 0 7 0 10 -3
+c71 -84 133 -245 133 -358c0 -143 -86 -255 -180 -364c21 -68 39 -138 56 -207zM461 -203c68 24 113 95 113 164c0 90 -66 179 -173 190c24 -116 46 -231 60 -354zM74 28c0 -135 129 -247 264 -247c28 0 55 2 82 6c-14 127 -37 245 -63 364c-79 -8 -124 -61 -124 -119
+c0 -44 25 -91 81 -123c5 -5 7 -10 7 -15c0 -11 -10 -22 -22 -22c-3 0 -6 1 -9 2c-80 43 -117 115 -117 185c0 88 58 174 160 197c-14 58 -29 117 -46 175c-107 -121 -213 -243 -213 -403zM408 1045c-99 -48 -162 -149 -162 -259c0 -74 18 -133 36 -194
+c80 97 146 198 146 324c0 55 -4 79 -20 129z"/>
+                <g id="intro-notes"></g>
+            </svg>
+
+            <p class="intro-hint" data-i18n="intro.hint">Tekan tuts mana saja untuk masuk</p>
+            <button type="button" class="intro-silent" id="intro-silent" data-i18n="intro.silent">Masuk tanpa musik</button>
+        </div>
+        <div class="intro-bed">
+            <div class="keyboard" id="intro-keys" data-keys="intro" role="button" tabindex="0" data-i18n-attr="aria-label:intro.keys" aria-label="Piano. Tekan untuk masuk ke portofolio dengan musik."></div>
+        </div>
+    </div>
 
 
     <!-- =====================================================
@@ -88,9 +117,6 @@
         ====================================================== -->
         <section id="home" class="hero">
 
-            <span class="hero-streak streak-1" aria-hidden="true"></span>
-            <span class="hero-streak streak-2" aria-hidden="true"></span>
-
             <div class="container hero-grid">
 
                 <div class="hero-text">
@@ -143,7 +169,14 @@
                 <div class="hero-visual reveal" style="--delay: .2s">
 
                     <span class="photo-glow" aria-hidden="true"></span>
-                    <span class="photo-orbit" aria-hidden="true"></span>
+                    <!-- Siluet grand piano dari atas: senar dan rangka kuningan -->
+                    <svg class="grand" viewBox="0 0 520 560" aria-hidden="true">
+                        <defs><clipPath id="grand-clip"><path d="M44 520V92C44 44 82 18 128 18c62 0 92 40 100 108 9 80 62 110 134 128 74 18 114 62 114 134v132z"/></clipPath></defs>
+                        <path class="grand-body" d="M20 544V92C20 28 68-6 128-6c80 0 118 52 128 128 8 66 50 88 116 106 88 22 132 76 132 160v156z"/>
+                        <path class="grand-board" d="M44 520V92C44 44 82 18 128 18c62 0 92 40 100 108 9 80 62 110 134 128 74 18 114 62 114 134v132z"/>
+                        <g class="grand-strings" clip-path="url(#grand-clip)"><path d="M56 520V0"/><path d="M68 520V0"/><path d="M80 520V0"/><path d="M92 520V0"/><path d="M104 520V0"/><path d="M116 520V0"/><path d="M128 520V0"/><path d="M140 520V0"/><path d="M152 520V0"/><path d="M164 520V0"/><path d="M176 520V0"/><path d="M188 520V0"/><path d="M200 520V0"/><path d="M212 520V0"/><path d="M224 520V0"/><path d="M236 520V0"/><path d="M248 520V0"/><path d="M260 520V0"/><path d="M272 520V0"/><path d="M284 520V0"/><path d="M296 520V0"/><path d="M308 520V0"/><path d="M320 520V0"/><path d="M332 520V0"/><path d="M344 520V0"/><path d="M356 520V0"/><path d="M368 520V0"/><path d="M380 520V0"/><path d="M392 520V0"/><path d="M404 520V0"/><path d="M416 520V0"/><path d="M428 520V0"/><path d="M440 520V0"/><path d="M452 520V0"/><path d="M464 520V0"/></g>
+                        <path class="grand-frame" d="M44 452h432M44 520V92C44 44 82 18 128 18c62 0 92 40 100 108 9 80 62 110 134 128 74 18 114 62 114 134v132z"/>
+                    </svg>
                     <span class="photo-ring" aria-hidden="true"></span>
 
                     <div class="photo-frame">
@@ -179,6 +212,12 @@
                 </div>
 
             </div>
+
+            <!-- Tuts piano: bisa dimainkan, dan bergerak mengikuti lagu -->
+            <div class="hero-piano">
+                <div class="keyboard" data-keys="hero"></div>
+            </div>
+
         </section>
 
 
@@ -186,20 +225,20 @@
         <div class="marquee" aria-hidden="true">
             <div class="marquee-track">
                 <div class="marquee-group">
-                    <span>Business Development</span><span class="marquee-star">✦</span>
-                    <span>Entrepreneurship</span><span class="marquee-star">✦</span>
-                    <span>Digital Marketing</span><span class="marquee-star">✦</span>
-                    <span>Content Creation</span><span class="marquee-star">✦</span>
-                    <span>Public Speaking</span><span class="marquee-star">✦</span>
-                    <span>Creative Business</span><span class="marquee-star">✦</span>
+                    <span>Business Development</span><span class="marquee-star">♪</span>
+                    <span>Entrepreneurship</span><span class="marquee-star">♪</span>
+                    <span>Digital Marketing</span><span class="marquee-star">♪</span>
+                    <span>Content Creation</span><span class="marquee-star">♪</span>
+                    <span>Public Speaking</span><span class="marquee-star">♪</span>
+                    <span>Creative Business</span><span class="marquee-star">♪</span>
                 </div>
                 <div class="marquee-group">
-                    <span>Business Development</span><span class="marquee-star">✦</span>
-                    <span>Entrepreneurship</span><span class="marquee-star">✦</span>
-                    <span>Digital Marketing</span><span class="marquee-star">✦</span>
-                    <span>Content Creation</span><span class="marquee-star">✦</span>
-                    <span>Public Speaking</span><span class="marquee-star">✦</span>
-                    <span>Creative Business</span><span class="marquee-star">✦</span>
+                    <span>Business Development</span><span class="marquee-star">♪</span>
+                    <span>Entrepreneurship</span><span class="marquee-star">♪</span>
+                    <span>Digital Marketing</span><span class="marquee-star">♪</span>
+                    <span>Content Creation</span><span class="marquee-star">♪</span>
+                    <span>Public Speaking</span><span class="marquee-star">♪</span>
+                    <span>Creative Business</span><span class="marquee-star">♪</span>
                 </div>
             </div>
         </div>
@@ -216,6 +255,12 @@
                     <h2 class="section-title" data-i18n="about.title">
                         Mengubah ide menjadi project yang <em>bermakna</em>.
                     </h2>
+
+                    <!-- Notasi asli dari lagu di halaman ini -->
+                    <figure class="score-sheet">
+                        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" class="score" aria-hidden="true" viewBox="0.0000 -0.0000 47.1335 8.5122"><g transform="translate(0.0000, 6.9622)"><line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="47.0835" y2="0"/></g><g transform="translate(0.0000, 5.9622)"><line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="47.0835" y2="0"/></g><g transform="translate(0.0000, 4.9622)"><line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="47.0835" y2="0"/></g><g transform="translate(0.0000, 3.9622)"><line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="47.0835" y2="0"/></g><g transform="translate(0.0000, 2.9622)"><line stroke-linejoin="round" stroke-linecap="round" stroke-width="0.1000" stroke="currentColor" x1="0.0500" y1="0" x2="47.0835" y2="0"/></g><g transform="translate(0.0000, 1.9622)"><rect x="16.7140" y="-0.1000" width="1.9563" height="0.2000" ry="0.1000" fill="currentColor"/></g><g transform="translate(39.7160, 4.9622)"><rect x="0.0000" y="-2.0000" width="0.1900" height="4.0000" ry="0.0000" fill="currentColor"/></g><g transform="translate(29.7166, 4.9622)"><rect x="0.0000" y="-2.0000" width="0.1900" height="4.0000" ry="0.0000" fill="currentColor"/></g><g transform="translate(19.8637, 4.9622)"><rect x="0.0000" y="-2.0000" width="0.1900" height="4.0000" ry="0.0000" fill="currentColor"/></g><g transform="translate(46.9435, 4.9622)"><rect x="0.0000" y="-2.0000" width="0.1900" height="4.0000" ry="0.0000" fill="currentColor"/></g><g transform="translate(36.9797, 4.9622)"><rect x="-0.0650" y="-0.8138" width="0.1300" height="3.3138" ry="0.0400" fill="currentColor"/></g><g transform="translate(33.9125, 4.4622)"><path transform="scale(0.0040, -0.0040)" d="M218 136c55 0 108 -28 108 -89c0 -71 -55 -121 -102 -149c-35 -21 -75 -34 -116 -34c-55 0 -108 28 -108 89c0 71 55 121 102 149c35 21 75 34 116 34z" fill="currentColor"/></g><g transform="translate(33.9775, 4.9622)"><rect x="-0.0650" y="-0.3138" width="0.1300" height="3.3138" ry="0.0400" fill="currentColor"/></g><g transform="translate(36.9147, 3.9622)"><path transform="scale(0.0040, -0.0040)" d="M218 136c55 0 108 -28 108 -89c0 -71 -55 -121 -102 -149c-35 -21 -75 -34 -116 -34c-55 0 -108 28 -108 89c0 71 55 121 102 149c35 21 75 34 116 34z" fill="currentColor"/></g><g transform="translate(26.9446, 4.9622)"><rect x="-0.0650" y="-0.3138" width="0.1300" height="3.3138" ry="0.0400" fill="currentColor"/></g><g transform="translate(30.9752, 4.9622)"><rect x="-0.0650" y="0.1862" width="0.1300" height="3.1471" ry="0.0400" fill="currentColor"/></g><g transform="translate(30.9102, 4.9622)"><path transform="scale(0.0040, -0.0040)" d="M218 136c55 0 108 -28 108 -89c0 -71 -55 -121 -102 -149c-35 -21 -75 -34 -116 -34c-55 0 -108 28 -108 89c0 71 55 121 102 149c35 21 75 34 116 34z" fill="currentColor"/></g><g transform="translate(13.7878, 4.9622)"><path stroke-width="0.0800" stroke-linejoin="round" stroke-linecap="round" stroke="currentColor" fill="currentColor" d="M0.6521 -3.5450C3.4447 -5.3812 26.5380 -5.3812 29.3306 -3.5450L29.3306 -3.5450C26.5380 -5.2612 3.4447 -5.2612 0.6521 -3.5450z"/></g><g transform="translate(43.1184, 4.9622)"><rect x="-0.0650" y="-3.0000" width="0.1300" height="3.2410" ry="0.0400" fill="currentColor"/></g><g transform="translate(43.6334, 5.4622)"><path transform="scale(0.0040, -0.0040)" d="M0 0c0 31 25 56 56 56s56 -25 56 -56s-25 -56 -56 -56s-56 25 -56 56z" fill="currentColor"/></g><g transform="translate(41.8060, 5.4622)"><path transform="scale(0.0040, -0.0040)" d="M314 65c0 24 -21 41 -42 41c-4 0 -8 0 -12 -1c-31 -9 -78 -40 -115 -64s-84 -53 -104 -78c-7 -8 -10 -18 -10 -28c0 -24 21 -41 42 -41c4 0 8 0 12 1c31 9 77 40 114 64s84 53 104 78c7 8 11 18 11 28zM262 136c46 0 82 -21 82 -71c0 -19 -4 -39 -10 -57c-12 -37 -32 -72 -64 -94c-53 -36 -113 -50 -187 -50c-46 0 -83 21 -83 71c0 19 5 39 11 57c12 37 31 72 63 94c53 36 114 50 188 50z" fill="currentColor"/></g><g transform="translate(17.1050, 4.9622)"><rect x="-0.0650" y="-2.8138" width="0.1300" height="3.3138" ry="0.0400" fill="currentColor"/></g><g transform="translate(26.8796, 4.4622)"><path transform="scale(0.0040, -0.0040)" d="M218 136c55 0 108 -28 108 -89c0 -71 -55 -121 -102 -149c-35 -21 -75 -34 -116 -34c-55 0 -108 28 -108 89c0 71 55 121 102 149c35 21 75 34 116 34z" fill="currentColor"/></g><g transform="translate(13.8528, 4.9622)"><rect x="-0.0650" y="-1.8138" width="0.1300" height="3.3138" ry="0.0400" fill="currentColor"/></g><g transform="translate(13.7878, 2.9622)"><path transform="scale(0.0040, -0.0040)" d="M218 136c55 0 108 -28 108 -89c0 -71 -55 -121 -102 -149c-35 -21 -75 -34 -116 -34c-55 0 -108 28 -108 89c0 71 55 121 102 149c35 21 75 34 116 34z" fill="currentColor"/></g><g transform="translate(17.0400, 1.9622)"><path transform="scale(0.0040, -0.0040)" d="M218 136c55 0 108 -28 108 -89c0 -71 -55 -121 -102 -149c-35 -21 -75 -34 -116 -34c-55 0 -108 28 -108 89c0 71 55 121 102 149c35 21 75 34 116 34z" fill="currentColor"/></g><g transform="translate(7.6716, 4.9622)"><path transform="scale(0.0040, -0.0040)" d="M150 477c-28 0 -57 -9 -57 -33c0 -22 35 -25 35 -47c0 -32 -25 -58 -57 -58s-58 26 -58 58c0 64 67 103 137 103c91 0 169 -33 169 -114c0 -43 -4 -82 -42 -100c-9 -4 -14 -12 -14 -21s5 -18 14 -22c41 -19 56 -57 56 -103c0 -92 -79 -140 -179 -140c-79 0 -154 42 -154 113c0 36 30 66 66 66s65 -30 65 -66c0 -25 -40 -28 -40 -53c0 -27 32 -37 63 -37c49 0 63 61 63 117v16c0 54 -2 94 -50 94h-80c-10 0 -14 8 -14 15s4 14 14 14h80c49 0 50 43 50 99v8c0 54 -18 91 -67 91z" fill="currentColor"/></g><g transform="translate(7.5350, 6.9662)"><path transform="scale(0.0040, -0.0040)" d="M204 307c22 14 44 29 60 50c11 15 19 33 27 50c2 4 5 6 9 6c6 0 13 -5 13 -14v-245h72c10 0 15 -7 15 -14s-5 -15 -15 -15h-72v-8c0 -48 27 -94 72 -94c8 0 12 -5 12 -11s-4 -12 -12 -12c-44 0 -87 13 -131 13s-87 -13 -131 -13c-8 0 -12 6 -12 12s4 11 12 11c45 0 73 46 73 94v8h-167c-23 0 -31 14 -31 23c0 3 1 5 2 6c80 93 138 207 138 330c0 9 6 16 13 16h3c23 -7 47 -13 71 -13s48 6 71 13c2 1 3 1 5 1c11 0 18 -10 12 -17l-284 -330h167v131c0 8 1 17 8 22z" fill="currentColor"/></g><g transform="translate(4.1850, 2.9622)"><path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/></g><g transform="translate(5.2850, 4.4622)"><path transform="scale(0.0040, -0.0040)" d="M0 119c0 8 5 15 13 18l46 17v158c0 10 8 19 18 19s19 -9 19 -19v-145l83 31v158c0 10 9 19 19 19s18 -9 18 -19v-145l32 12c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -16 -13 -19l-46 -16v-160l32 11c2 1 5 1 7 1c11 0 20 -9 20 -20v-60c0 -8 -5 -15 -13 -18l-46 -17v-158c0 -10 -8 -19 -18 -19s-19 9 -19 19v145l-83 -31v-158c0 -10 -9 -19 -19 -19s-18 9 -18 19v145l-32 -12c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60c0 8 5 16 13 19l46 16v160l-32 -11c-2 -1 -5 -1 -7 -1c-11 0 -20 9 -20 20v60zM179 95l-83 -30v-160l83 30v160z" fill="currentColor"/></g><g transform="translate(0.8000, 5.9622)"><path transform="scale(0.0040, -0.0040)" d="M376 262c4 0 9 1 13 1c155 0 256 -128 256 -261c0 -76 -33 -154 -107 -210c-22 -17 -47 -28 -73 -36c3 -35 5 -70 5 -105c0 -19 -1 -39 -2 -58c-7 -120 -90 -228 -208 -228c-108 0 -195 88 -195 197c0 58 53 103 112 103c54 0 95 -47 95 -103c0 -52 -43 -95 -95 -95c-11 0 -21 2 -31 6c26 -39 68 -65 117 -65c96 0 157 92 163 191c1 18 2 37 2 55c0 31 -1 61 -4 92c-29 -5 -58 -8 -89 -8c-188 0 -333 172 -333 374c0 177 131 306 248 441c-19 62 -37 126 -45 191c-6 52 -7 103 -7 155c0 115 55 224 149 292c3 2 7 3 10 3c4 0 7 0 10 -3c71 -84 133 -245 133 -358c0 -143 -86 -255 -180 -364c21 -68 39 -138 56 -207zM461 -203c68 24 113 95 113 164c0 90 -66 179 -173 190c24 -116 46 -231 60 -354zM74 28c0 -135 129 -247 264 -247c28 0 55 2 82 6c-14 127 -37 245 -63 364c-79 -8 -124 -61 -124 -119c0 -44 25 -91 81 -123c5 -5 7 -10 7 -15c0 -11 -10 -22 -22 -22c-3 0 -6 1 -9 2c-80 43 -117 115 -117 185c0 88 58 174 160 197c-14 58 -29 117 -46 175c-107 -121 -213 -243 -213 -403zM408 1045c-99 -48 -162 -149 -162 -259c0 -74 18 -133 36 -194c80 97 146 198 146 324c0 55 -4 79 -20 129z" fill="currentColor"/></g><g transform="translate(11.1397, 4.9622)"><path transform="scale(0.0040, -0.0040)" d="M-23 -116c0 28 11 42 40 42c33 0 78 -13 119 -31l-132 158c-7 9 -10 17 -10 25c0 34 50 66 87 99c25 22 37 52 37 83c0 24 -8 49 -25 69l-35 42c-3 3 -4 7 -4 10c0 9 9 15 17 15c4 0 8 -1 11 -5l151 -180c7 -9 10 -17 10 -25c0 -34 -50 -66 -87 -99c-25 -22 -37 -52 -37 -83c0 -24 7 -49 24 -69l84 -99c3 -3 4 -7 4 -10c0 -9 -8 -16 -16 -16c-4 0 -9 2 -12 6c-18 21 -63 38 -97 38c-41 0 -53 -26 -53 -67c0 -35 11 -74 28 -94c5 -6 0 -13 -6 -13c-2 0 -4 0 -6 2c-45 54 -92 148 -92 202z" fill="currentColor"/></g><g transform="translate(24.1274, 2.9622)"><path transform="scale(0.0040, -0.0040)" d="M218 136c55 0 108 -28 108 -89c0 -71 -55 -121 -102 -149c-35 -21 -75 -34 -116 -34c-55 0 -108 28 -108 89c0 71 55 121 102 149c35 21 75 34 116 34z" fill="currentColor"/></g><g transform="translate(24.1924, 4.9622)"><rect x="-0.0650" y="-1.8138" width="0.1300" height="3.3138" ry="0.0400" fill="currentColor"/></g><g transform="translate(21.1901, 4.9622)"><rect x="-0.0650" y="-2.3138" width="0.1300" height="3.3138" ry="0.0400" fill="currentColor"/></g><g transform="translate(21.1251, 2.4622)"><path transform="scale(0.0040, -0.0040)" d="M218 136c55 0 108 -28 108 -89c0 -71 -55 -121 -102 -149c-35 -21 -75 -34 -116 -34c-55 0 -108 28 -108 89c0 71 55 121 102 149c35 21 75 34 116 34z" fill="currentColor"/></g></svg>
+                        <figcaption data-i18n="about.score">Potongan lagu di halaman ini: Gymnopédie No. 1, Erik Satie.</figcaption>
+                    </figure>
                 </div>
 
                 <div class="about-body">
@@ -279,7 +324,7 @@
 
                 <div class="section-head section-head-row reveal">
                     <div>
-                        <p class="eyebrow"><span class="eyebrow-index">✦</span><span data-i18n="interests.eyebrow">Minat Saya</span></p>
+                        <p class="eyebrow"><span class="eyebrow-index">♪</span><span data-i18n="interests.eyebrow">Minat Saya</span></p>
                         <h2 class="section-title" id="interests-title" data-i18n="interests.title">
                             Bidang yang <em>menggerakkan</em> saya.
                         </h2>
@@ -354,106 +399,42 @@
 
         <!-- =====================================================
              02 — LEARNING BY DOING (pengalaman detail dari CV)
-             Urutan: terbaru di atas. Kartu bisa dibuka untuk detail.
+             Dikelompokkan per kategori dalam pembatas map.
         ====================================================== -->
         <section id="experience" class="section experience">
-            <div class="container experience-grid">
+            <div class="container">
 
-                <div class="experience-intro reveal">
-                    <p class="eyebrow"><span class="eyebrow-index">02</span><span data-i18n="exp.eyebrow">Pengalaman</span></p>
-                    <h2 class="section-title">Learning by <em>doing</em>.</h2>
-                    <p class="section-intro" data-i18n="exp.intro">
-                        Kemampuan saya tidak hanya terbentuk di ruang kuliah, tetapi juga melalui pekerjaan,
-                        bisnis, organisasi, dan kepanitiaan. Buka setiap kartu untuk melihat peran,
-                        tanggung jawab, dan keterampilan yang saya dapatkan.
-                    </p>
-
-                    <ul class="exp-stats">
-                        <li>
-                            <strong>2021</strong>
-                            <span data-i18n="exp.stat1">Mulai berbisnis</span>
-                        </li>
-                        <li>
-                            <strong>6</strong>
-                            <span data-i18n="exp.stat2">Peran kepanitiaan</span>
-                        </li>
-                        <li>
-                            <strong>2</strong>
-                            <span data-i18n="exp.stat3">Organisasi kampus</span>
-                        </li>
-                    </ul>
-
-                    <div class="filter-bar" role="group" data-i18n-attr="aria-label:exp.filterLabel" aria-label="Filter pengalaman">
-                        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="exp.f.all">Semua</button>
-                        <button type="button" class="filter-btn" data-filter="work" aria-pressed="false" data-i18n="exp.f.work">Pekerjaan</button>
-                        <button type="button" class="filter-btn" data-filter="business" aria-pressed="false" data-i18n="exp.f.business">Bisnis</button>
-                        <button type="button" class="filter-btn" data-filter="organization" aria-pressed="false" data-i18n="exp.f.org">Organisasi</button>
-                        <button type="button" class="filter-btn" data-filter="committee" aria-pressed="false" data-i18n="exp.f.committee">Kepanitiaan</button>
+                <div class="section-head section-head-row reveal">
+                    <div>
+                        <p class="eyebrow"><span class="eyebrow-index">02</span><span data-i18n="exp.eyebrow">Pengalaman</span></p>
+                        <h2 class="section-title">Learning by <em>doing</em>.</h2>
                     </div>
+                    <p class="section-intro" data-i18n="exp.intro">
+                        Kemampuan saya terbentuk di ruang kuliah, pekerjaan, bisnis, organisasi, dan kepanitiaan.
+                        Pilih satu kategori untuk membuka bagan pengalamannya.
+                    </p>
                 </div>
 
+                <!-- Pembatas map per kategori. Klik untuk membuka bagannya (diatur script.js).
+                     Menambah pengalaman: salin satu <article class="exp-item"> ke tahun yang sesuai. -->
+                <div class="dividers reveal" id="dividers">
 
-                <div class="timeline" id="timeline">
-
-                    <!-- 1. PIMNAS -->
-                    <article class="exp-item reveal" data-category="committee">
-                        <div class="exp-marker"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+                    <!-- Pekerjaan -->
+                    <div class="divider divider--stone">
+                        <button type="button" class="divider-head" id="tab-work" aria-expanded="false" aria-controls="flow-work">
+                            <span class="divider-tab" data-i18n="exp.f.work">Pekerjaan</span>
+                            <span class="divider-info" data-i18n="exp.c.work">1 peran, 2025 – sekarang</span>
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="divider-body" id="flow-work" role="region" aria-labelledby="tab-work" inert>
+                            <div class="divider-clip">
+                            <div class="flow flow-1">
+                                <div class="branch">
+                                    <p class="branch-node"><span data-i18n="exp.dir.period">Jun 2025 – Sekarang</span></p>
+                                    <div class="branch-cards">
+                                        <article class="exp-item" data-category="work">
                         <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun">2026</span>
-                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
-                            </div>
-                            <h3 class="exp-role">VIP Liaison Officer</h3>
-                            <p class="exp-org" data-i18n="exp.pimnas.org">PIMNAS ke-39 · Universitas Diponegoro</p>
-                            <p class="exp-summary" data-i18n="exp.pimnas.sum">Mengoordinasikan pendampingan tamu VIP pada PIMNAS ke-39.</p>
-
-                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-pimnas">
-                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
-                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
-                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                            </button>
-                            <div class="exp-panel" id="exp-pimnas">
-                                <div class="exp-panel-inner">
-                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
-                                    <ul class="exp-list">
-                                        <li data-i18n="exp.pimnas.r1">Mengoordinasikan hubungan dan pendampingan tamu VIP.</li>
-                                        <li data-i18n="exp.pimnas.r2">Menjembatani komunikasi antara peserta, dosen, dan panitia penyelenggara.</li>
-                                        <li data-i18n="exp.pimnas.r3">Memastikan pendampingan tamu dan koordinasi acara berjalan lancar.</li>
-                                    </ul>
-                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
-                                    <ul class="tag-list">
-                                        <li>Guest Relations</li>
-                                        <li data-i18n="sk.communication">Komunikasi</li>
-                                        <li data-i18n="sk.eventCoord">Koordinasi Acara</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 2. FISIP Business Investment 2026 -->
-                    <article class="exp-item is-compact reveal" data-category="committee">
-                        <div class="exp-marker"><i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i></div>
-                        <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun">2026</span>
-                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
-                            </div>
-                            <h3 class="exp-role">Staff Sponsorship</h3>
-                            <p class="exp-org" data-i18n="exp.fbi.org">FISIP Business Investment 2026 · Ekonomi Kreatif BEM FISIP UNDIP</p>
-                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
-                            <p class="exp-summary" data-i18n="exp.fbi.sum">Bagian dari tim sponsorship yang mencari dukungan mitra untuk acara.</p>
-                        </div>
-                    </article>
-
-                    <!-- 3. Direktorat Akademik -->
-                    <article class="exp-item reveal" data-category="work">
-                        <div class="exp-marker"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div>
-                        <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun" data-i18n="exp.dir.period">Jun 2025 – Sekarang</span>
-                                <span class="chip-outline" data-i18n="exp.f.work">Pekerjaan</span>
-                            </div>
+                            <div class="exp-marker"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div>
                             <h3 class="exp-role">Intern, Assistant to the Academic Director's Secretary</h3>
                             <p class="exp-org" data-i18n="exp.dir.org">Direktorat Akademik · Universitas Diponegoro</p>
                             <p class="exp-summary" data-i18n="exp.dir.sum">Menangani administrasi harian dan surat-menyurat resmi di Direktorat Akademik UNDIP.</p>
@@ -486,151 +467,29 @@
                             </div>
                         </div>
                     </article>
-
-                    <!-- 4. KSB UNDIP -->
-                    <article class="exp-item reveal" data-category="organization">
-                        <div class="exp-marker"><i class="fa-solid fa-file-signature" aria-hidden="true"></i></div>
-                        <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun">2025</span>
-                                <span class="chip-outline" data-i18n="exp.f.org">Organisasi</span>
-                            </div>
-                            <h3 class="exp-role" data-i18n="exp.ksb.role">Sekretaris Umum</h3>
-                            <p class="exp-org">Business Study Class (KSB) · Universitas Diponegoro</p>
-                            <p class="exp-summary" data-i18n="exp.ksb.sum">Mengelola administrasi, dokumentasi, dan anggaran organisasi.</p>
-
-                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-ksb">
-                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
-                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
-                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                            </button>
-                            <div class="exp-panel" id="exp-ksb">
-                                <div class="exp-panel-inner">
-                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
-                                    <ul class="exp-list">
-                                        <li data-i18n="exp.ksb.r1">Mengelola administrasi, dokumentasi, dan penganggaran organisasi.</li>
-                                        <li data-i18n="exp.ksb.r2">Menjadi penghubung antara mahasiswa dan dosen.</li>
-                                    </ul>
-                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
-                                    <ul class="tag-list">
-                                        <li data-i18n="sk.admin">Administrasi</li>
-                                        <li data-i18n="sk.documentation">Dokumentasi</li>
-                                        <li data-i18n="sk.budgeting">Penganggaran</li>
-                                        <li data-i18n="sk.communication">Komunikasi</li>
-                                    </ul>
+                                    </div>
                                 </div>
                             </div>
+                            </div>
                         </div>
-                    </article>
+                    </div>
 
-                    <!-- 5. FISIP Shark Tank 2025 -->
-                    <article class="exp-item is-compact reveal" data-category="committee">
-                        <div class="exp-marker"><i class="fa-solid fa-sack-dollar" aria-hidden="true"></i></div>
+                    <!-- Bisnis -->
+                    <div class="divider divider--wine">
+                        <button type="button" class="divider-head" id="tab-business" aria-expanded="false" aria-controls="flow-business">
+                            <span class="divider-tab" data-i18n="exp.f.business">Bisnis</span>
+                            <span class="divider-info" data-i18n="exp.c.business">2 usaha, 2021 – sekarang</span>
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="divider-body" id="flow-business" role="region" aria-labelledby="tab-business" inert>
+                            <div class="divider-clip">
+                            <div class="flow flow-2">
+                                <div class="branch">
+                                    <p class="branch-node"><span data-i18n="exp.cs.period">2024 – Sekarang</span></p>
+                                    <div class="branch-cards">
+                                        <article class="exp-item" data-category="business">
                         <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun">2025</span>
-                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
-                            </div>
-                            <h3 class="exp-role" data-i18n="exp.shark.role">Koordinator Sponsorship &amp; Fundraising</h3>
-                            <p class="exp-org" data-i18n="exp.shark.org">FISIP Shark Tank 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
-                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
-                            <p class="exp-summary" data-i18n="exp.shark.sum">Mengoordinasikan tim sponsorship dan penggalangan dana untuk acara.</p>
-                        </div>
-                    </article>
-
-                    <!-- 6. FISIP Fashion Week 2025 -->
-                    <article class="exp-item is-compact reveal" data-category="committee">
-                        <div class="exp-marker"><i class="fa-solid fa-shirt" aria-hidden="true"></i></div>
-                        <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun">2025</span>
-                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
-                            </div>
-                            <h3 class="exp-role">Project Officer</h3>
-                            <p class="exp-org" data-i18n="exp.fw.org">FISIP Fashion Week 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
-                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
-                            <p class="exp-summary" data-i18n="exp.fw.sum">Bertanggung jawab atas perencanaan dan pelaksanaan project acara.</p>
-                        </div>
-                    </article>
-
-                    <!-- 7. Badan Usaha Milik BEM FISIP 2025 -->
-                    <article class="exp-item is-compact reveal" data-category="committee">
-                        <div class="exp-marker"><i class="fa-solid fa-shop" aria-hidden="true"></i></div>
-                        <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun">2025</span>
-                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
-                            </div>
-                            <h3 class="exp-role">Project Officer</h3>
-                            <p class="exp-org" data-i18n="exp.bum.org">Badan Usaha Milik BEM FISIP UNDIP 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
-                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
-                            <p class="exp-summary" data-i18n="exp.bum.sum">Bertanggung jawab atas perencanaan dan pelaksanaan project unit usaha BEM.</p>
-                        </div>
-                    </article>
-
-                    <!-- 8. Ekonomi Kreatif BEM FISIP UNDIP -->
-                    <article class="exp-item reveal" data-category="organization">
-                        <div class="exp-marker"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
-                        <div class="exp-card is-highlight">
-                            <div class="exp-meta">
-                                <span class="chip-sun">2024 – 2025</span>
-                                <span class="chip-outline" data-i18n="exp.f.org">Organisasi</span>
-                            </div>
-                            <h3 class="exp-role">Staff, Business &amp; Development</h3>
-                            <p class="exp-org" data-i18n="exp.ek.org">Ekonomi Kreatif · BEM FISIP Universitas Diponegoro</p>
-                            <p class="exp-summary" data-i18n="exp.ek.sum">Mendukung program kewirausahaan mahasiswa dan proyek pengembangan bisnis.</p>
-
-                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-ek">
-                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
-                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
-                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                            </button>
-                            <div class="exp-panel" id="exp-ek">
-                                <div class="exp-panel-inner">
-                                    <h4 data-i18n="exp.h.growth">Perkembangan peran</h4>
-                                    <ol class="role-steps">
-                                        <li>
-                                            <span class="step-year">2024</span>
-                                            <span class="step-role">Intern</span>
-                                        </li>
-                                        <li>
-                                            <span class="step-year">2025</span>
-                                            <span class="step-role">Staff, Business &amp; Development</span>
-                                        </li>
-                                    </ol>
-                                    <h4 data-i18n="exp.h.programs">Program kerja &amp; kepanitiaan</h4>
-                                    <ul class="exp-list">
-                                        <li>Staff Sponsorship — FISIP Business Investment 2026</li>
-                                        <li data-i18n="exp.ek.p2">Koordinator Sponsorship &amp; Fundraising — FISIP Shark Tank 2025</li>
-                                        <li>Project Officer — FISIP Fashion Week 2025</li>
-                                        <li data-i18n="exp.ek.p4">Project Officer — Badan Usaha Milik BEM FISIP UNDIP 2025</li>
-                                        <li data-i18n="exp.ek.p5">Koordinator Divisi Acara — FISIP Business Bootcamp</li>
-                                    </ul>
-                                    <h4 data-i18n="exp.h.results">Hasil &amp; pengakuan</h4>
-                                    <ul class="exp-list is-awards">
-                                        <li>Best Staff Economic Creative — BEM FISIP UNDIP 2025</li>
-                                        <li>Best Economic Creative Division Award — BEM UNDIP 2025</li>
-                                    </ul>
-                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
-                                    <ul class="tag-list">
-                                        <li>Entrepreneurship</li>
-                                        <li>Business Development</li>
-                                        <li>Sponsorship</li>
-                                        <li>Event Management</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 9. Culinary Semarang -->
-                    <article class="exp-item reveal" data-category="business">
-                        <div class="exp-marker"><i class="fa-solid fa-bowl-food" aria-hidden="true"></i></div>
-                        <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun" data-i18n="exp.cs.period">2024 – Sekarang</span>
-                                <span class="chip-outline" data-i18n="exp.f.business">Bisnis</span>
-                            </div>
+                            <div class="exp-marker"><i class="fa-solid fa-bowl-food" aria-hidden="true"></i></div>
                             <h3 class="exp-role">Co-Owner &amp; Food Blogger</h3>
                             <p class="exp-org">Culinary Semarang</p>
                             <p class="exp-summary" data-i18n="exp.cs.sum">Mempromosikan bisnis kuliner lokal di Semarang melalui konten yang menarik.</p>
@@ -658,15 +517,14 @@
                             </div>
                         </div>
                     </article>
-
-                    <!-- 10. Tabaico Mentai -->
-                    <article class="exp-item reveal" data-category="business">
-                        <div class="exp-marker"><i class="fa-solid fa-store" aria-hidden="true"></i></div>
+                                    </div>
+                                </div>
+                                <div class="branch">
+                                    <p class="branch-node"><span data-i18n="exp.tm.period">2021 – Sekarang</span></p>
+                                    <div class="branch-cards">
+                                        <article class="exp-item" data-category="business">
                         <div class="exp-card">
-                            <div class="exp-meta">
-                                <span class="chip-sun" data-i18n="exp.tm.period">2021 – Sekarang</span>
-                                <span class="chip-outline" data-i18n="exp.f.business">Bisnis</span>
-                            </div>
+                            <div class="exp-marker"><i class="fa-solid fa-store" aria-hidden="true"></i></div>
                             <h3 class="exp-role">Owner</h3>
                             <p class="exp-org">Tabaico Mentai</p>
                             <p class="exp-summary" data-i18n="exp.tm.sum">Mendirikan dan menjalankan bisnis mentai rice, mentai cake, dan dimsum.</p>
@@ -695,21 +553,238 @@
                             </div>
                         </div>
                     </article>
-
-                    <!-- 11. FISIP Business Bootcamp (tahun belum tercantum di CV) -->
-                    <article class="exp-item is-compact reveal" data-category="committee">
-                        <div class="exp-marker"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
-                        <div class="exp-card">
-                            <div class="exp-meta">
-                                <!-- LENGKAPI: tambahkan tahun, misal <span class="chip-sun">2025</span> -->
-                                <span class="chip-outline" data-i18n="exp.f.committee">Kepanitiaan</span>
+                                    </div>
+                                </div>
                             </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Organisasi -->
+                    <div class="divider divider--ivory">
+                        <button type="button" class="divider-head" id="tab-organization" aria-expanded="false" aria-controls="flow-organization">
+                            <span class="divider-tab" data-i18n="exp.f.org">Organisasi</span>
+                            <span class="divider-info" data-i18n="exp.c.org">2 organisasi, 2024 – 2025</span>
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="divider-body" id="flow-organization" role="region" aria-labelledby="tab-organization" inert>
+                            <div class="divider-clip">
+                            <div class="flow flow-2">
+                                <div class="branch">
+                                    <p class="branch-node">2025</p>
+                                    <div class="branch-cards">
+                                        <article class="exp-item" data-category="organization">
+                        <div class="exp-card">
+                            <div class="exp-marker"><i class="fa-solid fa-file-signature" aria-hidden="true"></i></div>
+                            <h3 class="exp-role" data-i18n="exp.ksb.role">Sekretaris Umum</h3>
+                            <p class="exp-org">Business Study Class (KSB) · Universitas Diponegoro</p>
+                            <p class="exp-summary" data-i18n="exp.ksb.sum">Mengelola administrasi, dokumentasi, dan anggaran organisasi.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-ksb">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-ksb">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
+                                    <ul class="exp-list">
+                                        <li data-i18n="exp.ksb.r1">Mengelola administrasi, dokumentasi, dan penganggaran organisasi.</li>
+                                        <li data-i18n="exp.ksb.r2">Menjadi penghubung antara mahasiswa dan dosen.</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li data-i18n="sk.admin">Administrasi</li>
+                                        <li data-i18n="sk.documentation">Dokumentasi</li>
+                                        <li data-i18n="sk.budgeting">Penganggaran</li>
+                                        <li data-i18n="sk.communication">Komunikasi</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                                    </div>
+                                </div>
+                                <div class="branch">
+                                    <p class="branch-node">2024 – 2025</p>
+                                    <div class="branch-cards">
+                                        <article class="exp-item" data-category="organization">
+                        <div class="exp-card is-highlight">
+                            <div class="exp-marker"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+                            <h3 class="exp-role">Staff, Business &amp; Development</h3>
+                            <p class="exp-org" data-i18n="exp.ek.org">Ekonomi Kreatif · BEM FISIP Universitas Diponegoro</p>
+                            <p class="exp-summary" data-i18n="exp.ek.sum">Mendukung program kewirausahaan mahasiswa dan proyek pengembangan bisnis.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-ek">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-ek">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.growth">Perkembangan peran</h4>
+                                    <ol class="role-steps">
+                                        <li>
+                                            <span class="step-year">2024</span>
+                                            <span class="step-role">Intern</span>
+                                        </li>
+                                        <li>
+                                            <span class="step-year">2025</span>
+                                            <span class="step-role">Staff, Business &amp; Development</span>
+                                        </li>
+                                    </ol>
+                                    <h4 data-i18n="exp.h.programs">Program kerja &amp; kepanitiaan</h4>
+                                    <ul class="exp-list">
+                                        <li>Staff Sponsorship — FISIP Business Investment 2026</li>
+                                        <li data-i18n="exp.ek.p2">Koordinator Sponsorship &amp; Fundraising — FISIP Shark Tank 2025</li>
+                                        <li>Project Officer — FISIP Fashion Week 2025</li>
+                                        <li data-i18n="exp.ek.p4">Project Officer — Badan Usaha Milik BEM FISIP UNDIP 2025</li>
+                                        <li data-i18n="exp.ek.p5">Koordinator Divisi Acara — FISIP Business Bootcamp 2025</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.results">Hasil &amp; pengakuan</h4>
+                                    <ul class="exp-list is-awards">
+                                        <li>Best Staff Economic Creative — BEM FISIP UNDIP 2025</li>
+                                        <li>Best Economic Creative Division Award — BEM UNDIP 2025</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li>Entrepreneurship</li>
+                                        <li>Business Development</li>
+                                        <li>Sponsorship</li>
+                                        <li>Event Management</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kepanitiaan -->
+                    <div class="divider divider--blush">
+                        <button type="button" class="divider-head" id="tab-committee" aria-expanded="false" aria-controls="flow-committee">
+                            <span class="divider-tab" data-i18n="exp.f.committee">Kepanitiaan</span>
+                            <span class="divider-info" data-i18n="exp.c.committee">6 peran, 2025 – 2026</span>
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="divider-body" id="flow-committee" role="region" aria-labelledby="tab-committee" inert>
+                            <div class="divider-clip">
+                            <div class="flow flow-wide">
+                                <div class="branch">
+                                    <p class="branch-node">2026</p>
+                                    <div class="branch-cards">
+                                        <article class="exp-item" data-category="committee">
+                        <div class="exp-card">
+                            <div class="exp-marker"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+                            <h3 class="exp-role">VIP Liaison Officer</h3>
+                            <p class="exp-org" data-i18n="exp.pimnas.org">PIMNAS ke-39 · Universitas Diponegoro</p>
+                            <p class="exp-summary" data-i18n="exp.pimnas.sum">Mengoordinasikan pendampingan tamu VIP pada PIMNAS ke-39.</p>
+
+                            <button type="button" class="exp-toggle" aria-expanded="false" aria-controls="exp-pimnas">
+                                <span class="when-closed" data-i18n="exp.more">Lihat detail</span>
+                                <span class="when-open" data-i18n="exp.less">Tutup detail</span>
+                                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="exp-panel" id="exp-pimnas">
+                                <div class="exp-panel-inner">
+                                    <h4 data-i18n="exp.h.resp">Tanggung jawab</h4>
+                                    <ul class="exp-list">
+                                        <li data-i18n="exp.pimnas.r1">Mengoordinasikan hubungan dan pendampingan tamu VIP.</li>
+                                        <li data-i18n="exp.pimnas.r2">Menjembatani komunikasi antara peserta, dosen, dan panitia penyelenggara.</li>
+                                        <li data-i18n="exp.pimnas.r3">Memastikan pendampingan tamu dan koordinasi acara berjalan lancar.</li>
+                                    </ul>
+                                    <h4 data-i18n="exp.h.skills">Keterampilan yang diasah</h4>
+                                    <ul class="tag-list">
+                                        <li>Guest Relations</li>
+                                        <li data-i18n="sk.communication">Komunikasi</li>
+                                        <li data-i18n="sk.eventCoord">Koordinasi Acara</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                                        <article class="exp-item is-compact" data-category="committee">
+                        <div class="exp-card">
+                            <div class="exp-marker"><i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i></div>
+                            <h3 class="exp-role">Staff Sponsorship</h3>
+                            <p class="exp-org" data-i18n="exp.fbi.org">FISIP Business Investment 2026 · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.fbi.sum">Bagian dari tim sponsorship yang mencari dukungan mitra untuk acara.</p>
+                        </div>
+                    </article>
+                                    </div>
+                                </div>
+                                <div class="branch">
+                                    <p class="branch-node">2025</p>
+                                    <div class="branch-cards">
+                                        <article class="exp-item is-compact" data-category="committee">
+                        <div class="exp-card">
+                            <div class="exp-marker"><i class="fa-solid fa-sack-dollar" aria-hidden="true"></i></div>
+                            <h3 class="exp-role" data-i18n="exp.shark.role">Koordinator Sponsorship &amp; Fundraising</h3>
+                            <p class="exp-org" data-i18n="exp.shark.org">FISIP Shark Tank 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.shark.sum">Mengoordinasikan tim sponsorship dan penggalangan dana untuk acara.</p>
+                        </div>
+                    </article>
+
+                                        <article class="exp-item is-compact" data-category="committee">
+                        <div class="exp-card">
+                            <div class="exp-marker"><i class="fa-solid fa-shirt" aria-hidden="true"></i></div>
+                            <h3 class="exp-role">Project Officer</h3>
+                            <p class="exp-org" data-i18n="exp.fw.org">FISIP Fashion Week 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.fw.sum">Bertanggung jawab atas perencanaan dan pelaksanaan project acara.</p>
+                        </div>
+                    </article>
+
+                                        <article class="exp-item is-compact" data-category="committee">
+                        <div class="exp-card">
+                            <div class="exp-marker"><i class="fa-solid fa-shop" aria-hidden="true"></i></div>
+                            <h3 class="exp-role">Project Officer</h3>
+                            <p class="exp-org" data-i18n="exp.bum.org">Badan Usaha Milik BEM FISIP UNDIP 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
+                            <p class="exp-summary" data-i18n="exp.bum.sum">Bertanggung jawab atas perencanaan dan pelaksanaan project unit usaha BEM.</p>
+                        </div>
+                    </article>
+
+                                        <article class="exp-item is-compact" data-category="committee">
+                        <div class="exp-card">
+                            <div class="exp-marker"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
                             <h3 class="exp-role" data-i18n="exp.bb.role">Koordinator Divisi Acara</h3>
-                            <p class="exp-org" data-i18n="exp.bb.org">FISIP Business Bootcamp · Ekonomi Kreatif BEM FISIP UNDIP</p>
+                            <p class="exp-org" data-i18n="exp.bb.org">FISIP Business Bootcamp 2025 · Ekonomi Kreatif BEM FISIP UNDIP</p>
                             <!-- LENGKAPI: tambahkan hasil/kontribusi spesifik jika ada -->
                             <p class="exp-summary" data-i18n="exp.bb.sum">Mengoordinasikan divisi acara dalam perencanaan dan pelaksanaan kegiatan.</p>
                         </div>
                     </article>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kantong depan: ringkasan angka -->
+                    <div class="divider divider--ink">
+                        <ul class="exp-stats">
+                        <li>
+                            <strong>2021</strong>
+                            <span data-i18n="exp.stat1">Mulai berbisnis</span>
+                        </li>
+                        <li>
+                            <strong>6</strong>
+                            <span data-i18n="exp.stat2">Peran kepanitiaan</span>
+                        </li>
+                        <li>
+                            <strong>2</strong>
+                            <span data-i18n="exp.stat3">Organisasi kampus</span>
+                        </li>
+                    </ul>
+                    </div>
 
                 </div>
 
@@ -876,15 +951,15 @@
                         </h2>
                     </div>
                     <p class="section-intro" data-i18n="projects.intro">
-                        Beberapa project yang merepresentasikan pengalaman saya. Klik folder
+                        Beberapa project yang merepresentasikan pengalaman saya. Klik map
                         untuk membuka galeri dan detail lengkapnya.
                     </p>
                 </div>
 
 
-                <!-- Folder proyek: dibuat otomatis oleh script.js dari projects-data.js.
+                <!-- Map proyek: dibuat otomatis oleh script.js dari projects-data.js.
                      Untuk mengubah teks atau foto, edit file projects-data.js -->
-                <div class="folder-grid reveal" id="folder-grid"></div>
+                <div class="book-shelf reveal" id="folder-grid"></div>
 
             </div>
         </section>
@@ -1153,9 +1228,12 @@
          FOOTER
     ====================================================== -->
     <footer class="footer">
+        <div class="footer-piano">
+            <div class="keyboard" data-keys="footer"></div>
+        </div>
         <div class="container footer-inner">
             <a href="#home" class="logo" aria-label="Mazaya Rully Fitriafasya — Home"><span class="logo-mark" aria-hidden="true">MR<em>F</em></span></a>
-            <p>© <span id="year">2026</span> Mazaya Rully Fitriafasya. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></p>
+            <p>© <span id="year">2026</span> Mazaya Rully Fitriafasya. <span data-i18n="footer.rights">Hak cipta dilindungi.</span><br><small data-i18n="footer.music">Musik: Gymnopédie No. 1, Erik Satie (domain publik)</small></p>
             <a href="#home" class="back-to-top">
                 <span data-i18n="footer.top">Kembali ke atas</span> <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
             </a>
@@ -1167,6 +1245,8 @@
     <script src="lang.js"></script>
     <script src="projects-data.js"></script>
     <script src="script.js"></script>
+    <script src="piano-notes.js"></script>
+    <script src="piano.js"></script>
 
 </body>
 
